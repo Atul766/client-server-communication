@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)https://github.com/users/Atul766/projects/2/settings -->
+<html lang="en" class="height-full js-focus-visible" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark" data-a11y-animated-images="system" data-a11y-link-underlines="true" data-css-features="site_disable_smooth_scrolling" data-js-focus-visible="" data-turbo-loaded="" data-qb-installed="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style type="text/css">.turbo-progress-bar {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #0076ff;
+  z-index: 2147483647;
+  transition:
+    width 300ms ease-out,
+    opacity 150ms 150ms ease-in;
+  transform: translate3d(0, 0, 0);
+}
+</style><style>
+:root {
+  --fontStack-monospace: "Monaspace Neon", ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace !important;
+}
+</style>
+
+
+
+
+  
+    
+  <link rel="dns-prefetch" href="https://github.githubassets.com/">
+  <link rel="dns-prefetch" href="https://avatars.githubusercontent.com/">
+  <link rel="dns-prefetch" href="https://github-cloud.s3.amazonaws.com/">
+  <link rel="dns-prefetch" href="https://user-images.githubusercontent.com/">
+  <link rel="preconnect" href="https://github.githubassets.com/" crossorigin="">
+  <link rel="preconnect" href="https://avatars.githubusercontent.com/">
+
+<script type="importmap">{"imports":{"react":"https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js","react-dom":"https://github.githubassets.com/assets/react-dom-374694ada842675b.js","react-dom/client":"https://github.githubassets.com/assets/react-dom-client-1601a12e3a58714f.js","react-is":"https://github.githubassets.com/assets/react-is-18615a3d4ff485f6.js","react/compiler-runtime":"https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js","react/jsx-dev-runtime":"https://github.githubassets.com/assets/react-jsx-dev-runtime-efc17d34288a51a6.js","react/jsx-runtime":"https://github.githubassets.com/assets/react-jsx-runtime-eb919aca46a092ba.js","scheduler":"https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js"}}</script>
+<meta name="react-profiling" content="0" data-turbo-transient="true">
+<meta name="react-import-map" content="react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@6bbbea1b6836" data-turbo-track="reload">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-dom-374694ada842675b.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-dom-client-1601a12e3a58714f.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-is-18615a3d4ff485f6.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-jsx-runtime-eb919aca46a092ba.js">
+
+  
+  
+
+  <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/light-8a97673f00e497fa.css"><link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/dark-501a487bcb1eb636.css"><link data-color-theme="light_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_high_contrast-7a378cbb4cdfd17c.css"><link data-color-theme="light_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind-8ae25d2872ac5d21.css"><link data-color-theme="light_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_colorblind_high_contrast-3156df85dc09145f.css"><link data-color-theme="light_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia-c43e2b39f5c1d358.css"><link data-color-theme="light_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/light_tritanopia_high_contrast-fce903ac65a15b3b.css"><link data-color-theme="dark_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_high_contrast-a35cd2e5c78dec3e.css"><link data-color-theme="dark_colorblind" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind-7de42f534c3315da.css"><link data-color-theme="dark_colorblind_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_colorblind_high_contrast-81a5bc3ef82bf4f0.css"><link data-color-theme="dark_tritanopia" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia-06420581f3765e81.css"><link data-color-theme="dark_tritanopia_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_tritanopia_high_contrast-092ba2fd9eb91973.css"><link data-color-theme="dark_dimmed" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed-14b50eb191edb797.css"><link data-color-theme="dark_dimmed_high_contrast" crossorigin="anonymous" media="all" rel="stylesheet" data-href="https://github.githubassets.com/assets/dark_dimmed_high_contrast-ba96876a17fe7849.css">
+
+  <style type="text/css">
+    :root {
+      --tab-size-preference: 4;
+    }
+
+    pre, code {
+      tab-size: var(--tab-size-preference);
+    }
+  </style>
+
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/primer-primitives-83ab4ca727f90dd3.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/primer-tailwind-compatible-11920333af026e18.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/global-4cdf0da1802c5590.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/github-ce3043acec3c407e.css">
+    <link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/tailwind-d68648b235857863.css">
+  
+
+  
+
+  <script type="application/json" id="client-env">{"locale":"en","featureFlags":["actions_enable_background_steps","actions_new_hosted_runner_image_select_sizes_and_versions","actions_runners_ssr","actions_workflow_language_service_allow_case_function","actions_workflows_react_toggle","agent_author_search_expansion","agent_author_search_expansion_ui_pulls","ai_resource_search","ai_resource_search_deeplinks","ai_resource_search_install","alternate_user_config_repo","billing_billable_licenses_complete_day","billing_discount_threshold_notification","billing_shared_compute_usage","blocked_user_ui_improvements","browser_stats_fixed_delivery_window","catalyst_lazy_define_indexed","ccr_implement_suggestion_refresh","ccr_scans_and_effort_tiers_ga","client_experiment_assignment_forwarding","code_quality_coverage_insights","code_quality_enablement_banner_targeting","code_view_checks_live_updates","code_view_raf_sticky_lines","codespaces_prebuild_region_target_update","coding_agent_third_party_model_ui","copilot-software-factories","copilot_a11y_enterprise_policies_ui","copilot_a11y_mcp_status","copilot_a11y_model_management","copilot_a11y_org_checkbox_positions","copilot_a11y_property_results_announcements","copilot_agent_snippy","copilot_agents_workbench_terminal","copilot_agents_workbench_workspace_files","copilot_api_agentic_issue_marshal_yaml","copilot_automation_continuous_history","copilot_automation_repo_mcp_servers","copilot_automations_pagination","copilot_automations_share_links","copilot_base_model_policy_row","copilot_chat_ahp_connection_bound_auth","copilot_chat_clear_model_selection_for_default_change","copilot_chat_disable_model_picker_while_streaming","copilot_chat_increase_token_padding","copilot_css_textarea_autosize","copilot_custom_copilots","copilot_custom_copilots_feature_preview","copilot_duplicate_thread","copilot_explain_error_next_action","copilot_extensions_removal_on_marketplace","copilot_fix_failed_workflows_all_skus","copilot_hide_hovercard","copilot_immersive_task_hyperlinking","copilot_issue_list_show_more","copilot_mission_control_agent_merge_fix_ci","copilot_mission_control_agent_merge_resolve_conflicts","copilot_mission_control_agent_merge_respond_to_copilot_code_reviews","copilot_mission_control_agent_merge_respond_to_reviewers","copilot_mission_control_automation_grouping","copilot_mission_control_awps_batching","copilot_mission_control_create_repository_client_tool","copilot_mission_control_early_stop","copilot_mission_control_environment_port_forwarding","copilot_mission_control_environments_web_kickoff","copilot_mission_control_hide_task_list_counts","copilot_mission_control_needs_attention","copilot_mission_control_pinned_tasks","copilot_mission_control_reasoning_effort","copilot_mission_control_reuse_project_workspace","copilot_mission_control_sandbox_request_image_override","copilot_mission_control_session_client_attribution","copilot_mission_control_task_alive_updates","copilot_mission_control_task_route_preloading","copilot_mission_control_task_sharing","copilot_mission_control_use_api_gateway","copilot_org_policy_page_focus_mode","copilot_policy_ui_refresh","copilot_quick_chat_recent_artifact_sessions","copilot_share_active_subthread","copilot_swe_agent_authorization_status_ui","copilot_swe_agent_automation_completed_trigger","copilot_swe_agent_automation_failed_trigger","copilot_swe_agent_automation_repository_owned","copilot_swe_agent_automation_resource_scoped_writes","copilot_swe_agent_code_scanning_alert_trigger","copilot_swe_agent_dependabot_alert_trigger","copilot_swe_agent_discussion_comment_trigger","copilot_swe_agent_discussion_opened_trigger","copilot_swe_agent_discussion_updated_trigger","copilot_swe_agent_hide_model_picker_if_only_auto","copilot_swe_agent_issue_assigned_trigger","copilot_swe_agent_issue_closed_trigger","copilot_swe_agent_issue_comment_trigger","copilot_swe_agent_issue_labeled_trigger","copilot_swe_agent_issue_reopened_trigger","copilot_swe_agent_issue_status_changed_trigger","copilot_swe_agent_mcp_permission_gate","copilot_swe_agent_merge_conflict_trigger","copilot_swe_agent_pr_comment_model_picker","copilot_swe_agent_pull_request_assigned_trigger","copilot_swe_agent_pull_request_closed_trigger","copilot_swe_agent_pull_request_comment_trigger","copilot_swe_agent_pull_request_converted_to_draft_trigger","copilot_swe_agent_pull_request_labeled_trigger","copilot_swe_agent_pull_request_merged_trigger","copilot_swe_agent_pull_request_opened_trigger","copilot_swe_agent_pull_request_ready_for_review_trigger","copilot_swe_agent_pull_request_reopened_trigger","copilot_swe_agent_pull_request_review_dismissed_trigger","copilot_swe_agent_pull_request_review_requested_trigger","copilot_swe_agent_pull_request_review_submitted_trigger","copilot_swe_agent_pull_request_review_thread_resolved_trigger","copilot_swe_agent_pull_request_review_thread_unresolved_trigger","copilot_swe_agent_pull_request_synchronize_trigger","copilot_swe_agent_secret_scanning_alert_trigger","copilot_swe_agent_sub_issue_added_trigger","copilot_swe_agent_use_subagents","copilot_task_api_github_rest_style","copilot_task_scoped_alive_channel","copilot_token_based_billing","copilot_user_can_upgrade_plan_field","datadog_rum","datadog_rum_custom_metrics","fgpat_permissions_selector_redesign","glc_code_quality_repo_settings_workflow_config","glc_secret_scanning_alert_list","global_issues_filtered_list_layout","global_nav_context_refresh","global_nav_optimize_mobile_size","home_dashboard_ga","in_product_messaging_datadog_monitoring","ipm_ubb_individual_budget_banner","issue_create_status_header","issue_draft_status","issue_fields_add_picker","issue_fields_multi_select","issue_relative_time_micro","issue_via_app_avatar","issue_viewer_activity_tab_onboarding_notice","issues_board_card_drawer","issues_board_hidden_groups","issues_board_query_discovery","issues_board_refresh_polling","issues_bounded_conversation","issues_bounded_conversation_controllers","issues_filter_selection_deltas","issues_index_query_persistence","issues_lazy_load_comment_box_suggestions","issues_react_chrome_container_query_fix","issues_react_include_bots_in_pickers","issues_react_ui_feedback","issues_sidebar_views_section","issues_view_hierarchy","labels_archiving","labels_archiving_info","landing_pages_ninetailed","lifecycle_label_name_updates","marketing_cookie_consent_banner","memex_live_update_hovercard","memex_mwl_filter_field_delimiter","memex_remove_deprecated_type_issue","memex_roadmap_drag_style","merge_queue_restricted_pushers_warning","merge_status_header_feedback","new_batched_queries_hook","noodles_collaborator_roles","noodles_copilot_fusion_high","noodles_copilot_personal_billing","noodles_decision_highlights","noodles_html_preview_prompt","noodles_html_preview_prompt_takeover","noodles_index_layout","noodles_pause_doc_updates_at_capacity","noodles_with_primer","noodles_xmas_easter_egg","octocaptcha_origin_optimization","one_copilot_chat","one_copilot_code_menu_session","one_copilot_disconnected_pr_fallback","one_copilot_environment_picker_empty_state","one_copilot_environment_strip_tour","one_copilot_image_generation","one_copilot_relaunch_announcement","planning_board_agent_task_status","pr_unified_on_empty_side","primer_react_blankslate_compact_default","primer_react_css_anchor_positioning","prs_contextual_comment_controls","prs_copilot_app_open_action","prs_copilot_assignee_session_indicator","prs_css_anchor_positioning","prs_desktop_checkout","prs_files_changed_persist_diff_entries","prs_mergeability_live_updates_trailing","prs_overview_re_run_checks","prs_stale_session_block","prx_files","pull_request_artifacts_overview","pull_request_file_tree_prefetch_on_hover_50ms","pull_request_files_virtualization","pull_request_persister","pull_request_virtualization_image_estimate","pull_request_virtualization_loader_batching","pull_request_virtualization_scroll_compensation","pull_request_virtualization_scroll_intent","pull_requests_deferred_highlight_fallback","pull_requests_persistent_whitespace_preferences","react_blob_ssr_content_visibility","react_data_router_nonblocking_revalidation","react_data_router_request_protection","react_data_router_tanstack_allowed","react_query_props_with_key","react_sandbox_future_tanstack","repo_app_issues_dashboard","repo_app_pulls_dashboard","repo_app_turbo","repo_import_custom_properties","repo_issues_sidebar_layout","repo_pulls_dashboard_surface","repos_contributors_limited_default_range","repository_suggester_elastic_search","rule_groups_ux","rulesets_actor_list_editor","sample_network_conn_type","scribe_artifacts_api","scribe_artifacts_html","secret_scanning_public_monitoring_hide_preview_labels","secret_scanning_public_monitoring_hide_validity_coming_soon","see_who_reacted","session_logs_ungroup_reasoning_text","set_sha256_on_repo_creation_form","sha256_repo_creation","site_banner_desktop_copilot_app","site_download_options_pixel_mona","site_global_banner_copilot_fusion_usage_2026","site_global_banner_noodles_waitlist","site_homepage_refresh_2026","slash_commands_portal","speculation_rules_ui_service","swp_forms_disable_octocaptcha","track_notifications_settings_usage","trusted_types_policies","trusted_types_worker","turbo_link_eligibility_optimization","ui_route_code_view","ui_route_issues","ui_route_repos","ui_service_blue_bar","ui_service_eligible","ui_service_gate_aware_external_check","ui_service_pin_primer_portal_root","ui_service_plain_link_soft_nav","ui_service_repo_issues_intent_preload","ui_service_soft_nav_scroll_focus","unified_batch_pr_comments","update_issue_suggestions","viewscreen_sandbox","warn_inaccessible_attachments","webp_support"],"login":"Atul766","uiComputeCohort":"treatment","githubDomain":"https://github.com","copilotApiOverrideUrl":"https://api.individual.githubcopilot.com","cmcApiUrl":"https://api.github.com/cmc_internal/api"}</script>
+<script type="application/json" id="datadog-rum-config">{"version":1,"applicationId":"851db457-c3a9-463b-b2e5-906d1ef37118","clientToken":"eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaEpoZFhSb1pXNTBhV05oZEdWa0Jqb0dSVlE9IiwiZXhwIjoiMjAyNi0xMi0xOFQxMDo1NjoxMS42NjJaIiwicHVyIjoiYnJvd3Nlcl9zdGF0czpjbGllbnRfdG9rZW4ifX0--95ce77c1505d138464898958db9ac38e7364ae4c","site":"datadoghq.com","service":"github-ui","env":"production","proxyUrl":"https://api.github.com/_private/browser/rum","sessionSampleRate":25.0,"profilingSampleRate":0.0}</script>
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/wp-runtime-2fcc0244faf790f2.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/app-runtime-d9b4606b663f645c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/react-core-8cd9c79c114c1038.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/96683-ead5eac60e3f2e9f.js">
+<script crossorigin="anonymous" type="module" src="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/core-faad40b19415a64e.js.download" defer="defer"></script>
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/app-runtime.339a2d640254a8bc.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/primer-react-css.a64fd9a0a2f09ba9.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/react-core.c522f48ccdb81898.module.css">
+    <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/primer-react-124ca68397030e97.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/28372-941df64f03680bea.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/13856-bfbfae367e17b4c9.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/94510-be317264c6586481.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/74314-8eb8c22044e956ee.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/11346-e1dbd20859bbce33.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/5149-1b2a4dfc89da7108.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/6184-d2bb14ac5d556244.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/47669-6195fc6da3528635.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/95184-b0ed055bc0a1fb63.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/5517-e1a683cb07146e8e.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/41396-52e782f2b8366094.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/42000-3c971d248486cbef.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/44661-969fafa30aa2a991.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/97796-01410ebdcbc24bf0.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/13048-36c59f0d1ab0af27.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/20677-e6482967a82ce70a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/69654-67dec11945869b43.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/1416-35e26d515049a498.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/135-133634b032282cf6.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/31170-aa17255305991c43.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/62240-cf23fab28aa25fd5.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/34071-005e6bd78d70328c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/4947-ce54f9b53eb74179.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/47071-27dd9534607ea853.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/14704-4e01fa18936db068.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/52306-9af5e61d0e635225.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/26381-992c619370fc2475.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/95223-2a7698047371ba4c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/48005-d157bd132d753e55.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/43022-12824041369d26f8.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/84780-8f912662c6b1df1c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/56287-f0c06e7f90f3fe3a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/42498-7df825756047a866.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/62711-7da8aa2204a1b9f1.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/60380-c987db9c44a6ab9a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/49336-8de4e225f67123d5.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/66181-41f445829d76efc8.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/37009-d23a3515962d38ee.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/55302-9155093dee315396.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/74801-e4db004cb8f902ec.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/18761-d657259fb46b91f0.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/40998-c3393eac01669810.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/51498-7eedd1899da0aae2.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/30234-47c5f53675c6afc1.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/20994-98f8d0c2be41d488.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/22121-d3c006fde6a34bc6.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/66634-f44209ae5043fda5.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/45508-8d216f8821e4b040.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/41710-cb873249000bf831.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/33476-e970d5764595a815.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/14965-ed8298b4fdf486e3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/61867-8e0992a5be1184f3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/8905-81d745cf4d0bd3ff.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/95458-b73b951b5f22f433.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/71384-a7764c5083fedc81.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/80707-03e9a284ca656f30.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/78976-71c851a728027fc4.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/77693-5d95d70f86c3ee78.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/2714-b89ae673c0dff7c0.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/9764-bf554114be66ddf3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/87225-eb880544d47b136e.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/71182-67d5990c643047c7.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/52817-26954cfb6f600cdd.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/27999-f7882361164311d4.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/43483-3b244ae62156b933.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/22641-c8c471a89180a839.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/22458-3cccca2672b41ac0.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/63524-9dc975d9ab00c88d.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/30830-88a78e90264db6ac.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/44479-d9cf4684c8f1c653.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/24030-f0bc3f792d57be4a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/31555-e979b1e41601fc73.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/75007-e11a0f19eb50116c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/80057-7bbc63f438b4e050.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/12168-1dfeadf961fee04f.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/72335-499ba1c6486256c8.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/20596-10fc10c6b2d85c4c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/34049-472cdfc42c552208.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/26812-b9ecc80fbe5f89a3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/9891-ae90e4ce2dfbd95a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/13800-53a2324bc8e4efa8.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/1110-fd852dd26972328a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/43036-8eb0a56c6bb7cbcb.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/26909-15be70aa53eea2eb.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/73470-8c2c72b3f6ca8ff1.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/60327-9ce33b0db8a4232e.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/25260-7d8a4939cc0513f3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/64114-5dcba3b9cc98f35b.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/44980-b0d81113d613e7c3.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/58457-b7418dac0e2e7f68.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/34046-5d5d28f1d351dcf1.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/69014-aeb297c0907f2ef2.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/54410-bd85d04f724e5893.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/18668-2e653855d33d93b0.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/72565-19b07b168a55d07a.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/77822-3585d666e8bb7fff.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/62306-e3fabf3f7deacc72.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/39527-7076fa91cf00989f.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/94920-bd858dc3085b0324.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/10416-db2fbbc97986ec83.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/38094-6a6273c34ec29283.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/12531-b6e2303073501d66.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/45397-b0f7e569ccb63ea6.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/40458-ff58c59f86233125.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/88240-afecd0a3af57a186.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/82794-35d86fa3a4a467a1.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/86218-7a9db3ba10a35841.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/29462-3ea12df7194d10be.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/91171-1c9ae7ed38c5cbfd.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/93112-3c60d52908a2ccb6.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/62785-3222f464aaee4a7e.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/93720-67c7145ea5408a99.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/14857-41ed18a67780be4e.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/64343-c939175d208af34c.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/93976-b9c8975b3afb8266.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/72102-1f8e5f31d1361ac5.js">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/30337-6b721ba23da9c98b.js">
+<script crossorigin="anonymous" type="module" src="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/memex-dae4a394e92c6d88.js.download" defer="defer"></script>
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/1110.2c57b2a45f85e7e7.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/62306.d9eca81df83babf2.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/45397.7e26d8179d17d5cc.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/82794.ed2a86f0ca69d378.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/64343.1702f4be0ef86b02.module.css">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/memex.7ffa6cadcb13910b.module.css">
+
+
+  <title>Settings · @Atul766's untitled project</title>
+
+
+
+  <meta name="route-pattern" content="/users/:user_id/projects/:memex_number(/views/:view_number)(.:format)" data-turbo-transient="">
+  <meta name="route-controller" content="users_memexes" data-turbo-transient="">
+  <meta name="route-action" content="show" data-turbo-transient="">
+  <meta name="fetch-nonce" content="v2:8d6d881f-3d43-4a79-862e-d21bcd3bcc2c">
+
+    
+  <meta name="current-catalog-service-hash" content="efb1a7435172b578b2ef2df0d3741d06c60ae6da55fea8adc49f8e0160c714ba">
+
+
+  <meta name="request-id" content="E147:E6C22:106D493:17393FE:6B23BFBA" data-turbo-transient="true"><meta name="html-safe-nonce" content="abfcf1124ad85aac88be6fd50da30ec0b9da9c8b01c40a38521c52d2b8bd29af" data-turbo-transient="true"><meta name="visitor-payload" content="eyJyZWZlcnJlciI6Imh0dHBzOi8vZ2l0aHViLmNvbS91c2Vycy9BdHVsNzY2L3Byb2plY3RzLzIiLCJyZXF1ZXN0X2lkIjoiRTE0NzpFNkMyMjoxMDZENDkzOjE3MzkzRkU6NkIyM0JGQkEiLCJ2aXNpdG9yX2lkIjoiNDEwODE3MTM2OTMyMzM0ODYzIiwicmVnaW9uX2VkZ2UiOiJjZW50cmFsaW5kaWEiLCJyZWdpb25fcmVuZGVyIjoiY2VudHJhbHVzIn0=" data-turbo-transient="true"><meta name="visitor-hmac" content="d7424b5248bbe8cdab8145c6b9611f48b4203304e42d38a8bb21fa147ba57e35" data-turbo-transient="true">
+
+
+
+
+  <meta name="github-keyboard-shortcuts" content="memex-table-navigation,memex-table-manipulation,copilot" data-turbo-transient="true">
+  
+
+  <meta name="selected-link" value="/users/Atul766/projects/2" data-turbo-transient="">
+  <link rel="assets" href="https://github.githubassets.com/">
+
+    <meta name="google-site-verification" content="Apib7-x98H0j5cPqHWwSMm6dNU4GmODRoqxLiDzdx9I">
+
+<meta name="octolytics-url" content="https://collector.github.com/github/collect"><meta name="octolytics-actor-id" content="206176679"><meta name="octolytics-actor-login" content="Atul766"><meta name="octolytics-actor-hash" content="d47675b0933a7c564453a7a9557a9d87fe53afcf0da136a64a5cadb3caf71362">
+
+
+
+
+
+  
+
+  
+
+
+
+
+    <meta name="user-login" content="Atul766">
+
+  <link rel="sudo-modal" href="https://github.com/sessions/sudo_modal">
+
+    <meta name="viewport" content="width=device-width">
+
+    
+
+      <meta name="description" content="GitHub is where people build software. More than 225 million people use GitHub to discover, fork, and contribute to over 800 million projects.">
+
+      <link rel="search" type="application/opensearchdescription+xml" href="https://github.com/opensearch.xml" title="GitHub">
+
+    <link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub">
+    <meta property="fb:app_id" content="1401488693436528">
+    <meta name="apple-itunes-app" content="app-id=1477376905, app-argument=https://github.com/users/Atul766/projects/2">
+
+      <meta name="twitter:image" content="https://opengraph.githubassets.com/a97580656af412de7c6fb59535dd45dc09796d030c26afca0d50b57d141ec0aa/users/Atul766/projects/2"><meta name="twitter:site" content="@github"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="@Atul766's untitled project • Atul766"><meta name="twitter:description" content="A small project using Python. How to Client and Server create using the python ">
+  <meta property="og:image" content="https://opengraph.githubassets.com/a97580656af412de7c6fb59535dd45dc09796d030c26afca0d50b57d141ec0aa/users/Atul766/projects/2"><meta property="og:image:alt" content="A small project using Python. How to Client and Server create using the python "><meta property="og:image:width" content="1200"><meta property="og:image:height" content="600"><meta property="og:site_name" content="GitHub"><meta property="og:type" content="object"><meta property="og:title" content="@Atul766's untitled project • Atul766"><meta property="og:url" content="https://github.com/users/Atul766/projects/2"><meta property="og:description" content="A small project using Python. How to Client and Server create using the python ">
+  
+
+
+      <link rel="shared-web-socket" href="wss://alive.github.com/_sockets/u/206176679/ws?session=eyJ2IjoiVjMiLCJ1IjoyMDYxNzY2NzksInMiOjI0NzQ2NTM0MzIsImMiOjI1Mzc1NjgyMjUsInQiOjE3OTc1MDQ5NzEsImEiOiJ3ZWIifQ==--5d5d84eb54b55c3bd7c3664858e5a9db9a9b7c11e428e0bd007a4968f8a765cc" data-refresh-url="/_alive" data-session-id="f16b4c6622e62dc4edd376e522102990f542d5405c987b7547de0d94b6788a1c">
+
+      <meta name="hostname" content="github.com">
+
+
+      <meta name="keyboard-shortcuts-preference" content="all">
+      <meta name="hovercards-preference" content="true">
+      <meta name="announcement-preference-hovercard" content="true">
+
+        <meta name="expected-hostname" content="github.com">
+
+
+  <meta http-equiv="x-pjax-version" content="d0e1fc3919a26b98789248d83c578e77b508de3903aaa57ffb6c1e0e03d18d40" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-csp-version" content="b790c3d40506cbff150adfaab4d3499aea80b53c033a880b4c8d20290a2b3e69" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-css-version" content="7d5c7d626d76383ba98bd3a170a967e2c9f0e8ae48705d21c1b6e5a83c6befee" data-turbo-track="reload">
+  <meta http-equiv="x-pjax-js-version" content="d473abb9df794abc113baac1294dbbeb111d076055590afd08f962f19f1ee5e9" data-turbo-track="reload">
+
+  <meta name="turbo-cache-control" content="no-preview" data-turbo-transient="">
+
+      <meta name="turbo-visit-control" content="reload">
+
+
+
+    
+
+    <meta name="turbo-body-classes" content="logged-in env-production page-responsive height-full d-flex flex-column text-rendering-optimize-speed">
+  <meta name="disable-turbo" content="false">
+
+
+  <meta name="browser-stats-url" content="https://api.github.com/_private/browser/stats">
+
+
+  <meta name="browser-errors-url" content="https://api.github.com/_private/browser/errors">
+
+  <meta name="release" content="ff14820a3fc7e8cc75b49ab277226b5de4b11424" data-turbo-track="reload">
+  <meta name="ui-target" content="full">
+
+  <link rel="mask-icon" href="https://github.githubassets.com/assets/pinned-octocat-093da3e6fa40.svg" color="#000000">
+  <link rel="alternate icon" class="js-site-favicon" type="image/png" href="https://github.githubassets.com/favicons/favicon-dark.png">
+  <link rel="icon" class="js-site-favicon" type="image/svg+xml" href="https://github.githubassets.com/favicons/favicon-dark.svg" data-base-href="https://github.githubassets.com/favicons/favicon">
+
+<meta name="theme-color" content="#1e2327">
+<meta name="color-scheme" content="light dark">
+
+
+  <link rel="manifest" href="https://github.com/manifest.json" crossorigin="use-credentials">
+
+  <link data-rspack="@github-ui/github-ui:chunk-32156" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/32156.3bb3058a2eda1a9f.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-89201" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/89201.051afa9f482b4e2f.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-91803" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/91803.b4c8276042943928.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-85507" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/85507.86f53b629e76c140.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-56779" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/56779.c72acf5f6ee4407f.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-57099" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/57099.285607709acc6d79.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-85140" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/85140.4992e40fa500f347.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-60560" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/60560.d4923366e73d09ff.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-51035" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/51035.153972816f6c93af.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-74729" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/74729.adac94976530c54c.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-15670" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/15670.3dd090ba060ca71e.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-26427" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/26427.49ea0a319fc04114.module.css" crossorigin="anonymous"><link data-rspack="@github-ui/github-ui:chunk-15914" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/15914.efe5e769f04a8d1c.module.css" crossorigin="anonymous"></head>
+
+  <div class="turbo-progress-bar" style="--turbo-progress-bar-scale: 0.5670512898121097; opacity: 1;" data-render-mode="transform"></div><body class="logged-in env-production page-responsive height-full d-flex flex-column text-rendering-optimize-speed" style="overflow-wrap: break-word;">
+    <div data-turbo-body="" class="logged-in env-production page-responsive height-full d-flex flex-column text-rendering-optimize-speed" style="word-wrap: break-word;">
+      <div id="__primerPortalRoot__" style="z-index: 1000; position: absolute; width: 100%;" data-turbo-permanent=""><div data-component="Portal" style="position: relative; z-index: 1;"><div>
+<copy-project data-catalyst="">
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="https://github.com/users/Atul766/projects/beta/2/copy" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="rz2bnpWs4Yzn_wCcwL2TFfEsv5zbbbOyE3kHECjHRaoVUtGCbY7gQnQO5fKENy-IhCdUAxqUtHmqr0uDdmO3FA" autocomplete="off">
+    
+<dialog-helper>
+  <dialog data-test-selector="project-copy-dialog" id="copy-project-dialog-2" aria-modal="true" aria-labelledby="copy-project-dialog-2-title" aria-describedby="copy-project-dialog-2-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade overflow-visible Overlay--disableScroll">
+    <div data-view-component="true" class="Overlay-header">
+  <div class="Overlay-headerContentWrap">
+    <div class="Overlay-titleWrap">
+      <h1 class="Overlay-title " id="copy-project-dialog-2-title">
+        Make a copy
+      </h1>
+        
+    </div>
+    <div class="Overlay-actionWrap">
+      <button data-close-dialog-id="copy-project-dialog-2" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg></button>
+    </div>
+  </div>
+  
+</div>
+      
+      <div data-view-component="true" class="Overlay-body overflow-y-visible">
+        <p>
+          Make a copy of this project that can be used as a starting point for another project.
+        </p>
+
+        <ul class="list-style-none tmp-mb-3">
+          <li class="mb-1">
+            <svg aria-label="Green checkmark" role="img" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check color-fg-success">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+            Views, custom fields, insights, and workflows will be copied.
+          </li>
+          <li class="mb-1">
+            <svg aria-label="Dash" role="img" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-dash">
+    <path d="M2 7.75A.75.75 0 0 1 2.75 7h10a.75.75 0 0 1 0 1.5h-10A.75.75 0 0 1 2 7.75Z"></path>
+</svg>
+            Issues and pull requests will not be copied.
+          </li>
+          <li class="mb-1">
+            <label class="v-align-middle">
+              <input type="checkbox" class="v-align-middle" style="width: 16px;" name="memex_project_copy[include_draft_issues]">
+              <span class="v-align-middle">Draft issues will be copied if selected</span>
+            </label>
+          </li>
+        </ul>
+
+        <dl class="form-group mt-1">
+          <dt class="form-group-header">
+            <label for="project-owner" id="project-owner-label">Owner</label>
+          </dt>
+          <dd class="form-group-body">
+            <details class="js-owner-container position-relative details-reset details-overlay select-menu" data-target="copy-project.ownerPicker">
+              <summary class="btn select-menu-button with-gravatar" data-menu-button="" aria-describedby="project-owner-label" aria-haspopup="menu" role="button">
+                Select an owner
+              </summary>
+              <details-menu preload="" class="select-menu-modal position-absolute" style="z-index: 99;" src="/memexes/29409970/suggested_organizations" aria-labelledby="repository-owner-label" data-target="copy-project.ownerPickerMenu" role="menu">
+                <include-fragment data-target="copy-project.ownerPickerInclude" data-nonce="v2:8d6d881f-3d43-4a79-862e-d21bcd3bcc2c" data-view-component="true"><template shadowrootmode="open"><style>:host {display: block;}</style><slot></slot></template>
+  
+                  <span data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="tmp-my-3 mx-auto tmp-mx-auto d-block anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+
+  <div data-show-on-forbidden-error="" hidden="">
+    <div class="Box">
+  <div class="blankslate-container">
+    <div data-view-component="true" class="blankslate blankslate-spacious color-bg-default rounded-2">
+      
+
+      <h3 data-view-component="true" class="blankslate-heading">        Uh oh!
+</h3>
+      <p data-view-component="true" class="blankslate-description">        </p><p class="color-fg-muted my-2 mb-2 ws-normal">There was an error while loading. <a class="Link--inTextBlock" data-turbo="false" href="https://github.com/users/Atul766/projects/2/settings" aria-label="Please reload this page">Please reload this page</a>.</p>
+<p></p>
+
+</div>  </div>
+</div>  </div>
+</include-fragment>              </details-menu>
+            </details>
+          </dd>
+        </dl>
+        <div class="mb-1 mb-2">
+          <label class="d-block mb-1">New project name
+            <input class="width-full form-control" placeholder="Name" name="memex_project_copy[title]" value="[COPY] @Atul766's untitled project">
+          </label>
+        </div>
+</div>      <div data-view-component="true" class="Overlay-footer Overlay-footer--alignEnd Overlay-footer--divided">
+        <button data-close-dialog-id="copy-project-dialog-2" type="button" data-view-component="true" class="Button--secondary Button--medium Button d-inline-block">  <span class="Button-content">
+    <span class="Button-label">Cancel</span>
+  </span>
+</button>
+
+        <button data-target="copy-project.submitButton" data-disable-with="Creating project..." type="submit" data-view-component="true" class="Button--primary Button--medium Button d-inline-block" disabled="">  <span class="Button-content">
+    <span class="Button-label">Copy project</span>
+  </span>
+</button>
+
+</div>
+</dialog></dialog-helper>
+</form></copy-project>
+</div></div></div>
+      
+
+    <div class="position-relative header-wrapper js-header-wrapper ">
+      <a href="https://github.com/users/Atul766/projects/2/settings#start-of-content" data-skip-target-assigned="false" class="tmp-p-3 color-bg-accent-emphasis color-fg-on-emphasis show-on-focus js-skip-to-content">Skip to content</a>
+
+      <span data-view-component="true" class="progress-pjax-loader Progress position-fixed width-full">
+    <span style="width: 0%;" data-view-component="true" class="Progress-item progress-pjax-loader-bar left-0 top-0 color-bg-accent-emphasis"></span>
+</span>      
+      <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-lazy-react-partial-keyboard-shortcuts-dialog-fb81883cb5be8e70.js" fetchpriority="low">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/38963.b9fa93d22c34816a.module.css">
+
+<react-partial partial-name="keyboard-shortcuts-dialog" data-ssr="false" data-attempted-ssr="false" data-react-profiling="false" data-catalyst="" class="loaded">
+  
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"docsUrl":"https://docs.github.com/get-started/accessibility/keyboard-shortcuts"}}</script>
+  <div data-target="react-partial.reactRoot"><div class="d-none"></div></div>
+</react-partial>
+
+
+
+
+
+      
+
+        
+            <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-lazy-react-partial-app-install-banner-partial-ea989e11c47fdf90.js" fetchpriority="low">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/34019.d1225cba2717f97f.module.css">
+
+<react-partial partial-name="app-install-banner-partial" data-ssr="false" data-attempted-ssr="false" data-react-profiling="false" data-catalyst="" class="loaded">
+  
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{}}</script>
+  <div data-target="react-partial.reactRoot"></div>
+</react-partial>
+
+
+                
+                      <link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-42297-bb6143545411c399.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-98058-ae15dda657e2fadd.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/63720-89574cdaee2a15f5.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/66176-2c83d8b9f75ddae2.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-95407-e7062bb9b4c9ad46.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/92506-fd24f2ce1e5d5e97.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-64021-502af58f7a5904fd.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-59990-5b3642b98f228bf5.js" fetchpriority="low">
+<link crossorigin="anonymous" rel="modulepreload" href="https://github.githubassets.com/assets/chunk-lazy-react-partial-global-nav-bar-450e4aa058f740b8.js" fetchpriority="low">
+<link crossorigin="anonymous" media="all" rel="stylesheet" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/81758.e86846daf1b3f811.module.css">
+
+<react-partial partial-name="global-nav-bar" data-ssr="true" data-attempted-ssr="true" data-react-profiling="false" data-catalyst="" class="loaded">
+  
+  <script type="application/json" data-target="react-partial.embeddedData">{"props":{"contextRegion":{"crumbs":[{"crumb_type":"user","label":"Atul766","is_root":false,"href":"/Atul766"},{"crumb_type":"memexes_index","label":"Projects","is_root":false,"href":"/users/Atul766/projects"},{"crumb_type":"memex","label":"@Atul766's untitled project","is_root":false,"href":"/users/Atul766/projects/2"}],"localNavigation":[],"localNavigationUpdateChannel":null,"selectedLink":null},"owner":{"login":"Atul766","name":"Atul Sharma","avatarUrl":"https://avatars.githubusercontent.com/u/206176679?v=4"},"headerLogo":{"href":"/","aria-label":"Homepage "},"notifications":{"indicatorMode":"none","websocketChannel":"eyJjIjoibm90aWZpY2F0aW9uLWNoYW5nZWQ6MjA2MTc2Njc5IiwidCI6MTc5NzUwNDk3MX0=--55ec496a151013642d58bfd4abc842038359a71158027c2b27f1aa49db939a0b","fetchIndicatorSrc":"/notifications/indicator","fetchIndicatorEnabled":true},"issues":{"href":"/issues"},"pulls":{"href":"/pulls"},"contributedRepos":{"href":"/repos"},"copilot":{"show":true,"showAgentsButton":false,"showRelaunchAnnouncement":false,"licenseGrantNudge":null,"copilotChatUrl":"/github-copilot/chat","copilotApiUrl":"https://api.individual.githubcopilot.com"},"search":{"show":true,"showCommandPalette":true,"isSearchPage":false,"isJumpToSearch":false,"searchContext":{"scope":"owner:Atul766","user_id":"Atul766"}},"commandPalette":{"version":1,"initialPath":"/users/Atul766/projects/2","config":{"version":1,"dialog":{"title":"Command palette","inputLabel":"Search pages","inputPlaceholder":"Search pages..."},"modes":[{"character":"*","placeholder":"Search pages..."}]},"host":{"activationHotkey":"Mod+k,Mod+Alt+k","commandModeHotkey":"Mod+Shift+K","defaultOpen":false,"defaultQuery":""},"routeContext":{"version":1,"routeKey":"31527ddd567de9176b948216df63cabc5858b3aa97a42b2685a61212f3d3a693","rootPage":{"kind":"root","pageKey":"root","title":"GitHub"},"subject":{"id":"U_kgDODEoBpw","type":"User"},"pages":[{"kind":"nested","pageKey":"owner:U_kgDODEoBpw","title":"Atul766","label":"Atul766","scope":{"id":"U_kgDODEoBpw","type":"User"}}]},"contextualPages":{"endpoint":"/command_palette/jump_to_page_navigation","cachePartition":"5389cc8c1e21513c9eb7be09b750c240d552a67c18171df91091acbb49bbef4c"},"searchSettings":{"version":1,"cachePartition":"5389cc8c1e21513c9eb7be09b750c240d552a67c18171df91091acbb49bbef4c","providers":[{"id":"commands","endpoint":"/command_palette/commands","type":"commands","debounce":0,"supportedModes":["\u003e"]},{"id":"jump_to_page_navigation","endpoint":"/command_palette/jump_to_page_navigation","type":"prefetched","debounce":0,"supportedModes":[""],"supportedScopeTypes":["","owner","repository"]},{"id":"issues","endpoint":"/command_palette/issues","type":"remote","debounce":200,"supportedModes":["#","#"],"supportedScopeTypes":["owner","repository",""]},{"id":"jump_to","endpoint":"/command_palette/jump_to","type":"remote","debounce":200,"supportedModes":["@","@"],"supportedScopeTypes":["","owner"]},{"id":"jump_to_members_only","endpoint":"/command_palette/jump_to_members_only","type":"remote","debounce":200,"supportedModes":["@","@","",""],"supportedScopeTypes":["","owner"]},{"id":"jump_to_members_only_prefetched","endpoint":"/command_palette/jump_to_members_only_prefetched","type":"prefetched","debounce":0,"supportedModes":["@","@","",""],"supportedScopeTypes":["","owner"]},{"id":"files","endpoint":"/command_palette/files","type":"files","debounce":0,"supportedModes":["/"],"supportedScopeTypes":["repository"]},{"id":"discussions","endpoint":"/command_palette/discussions","type":"remote","debounce":200,"supportedModes":["#"],"supportedScopeTypes":["owner","repository"]},{"id":"projects","endpoint":"/command_palette/projects","type":"remote","debounce":200,"supportedModes":["#","!"],"supportedScopeTypes":["owner","repository"]},{"id":"recent_issues","endpoint":"/command_palette/recent_issues","type":"prefetched","debounce":0,"supportedModes":["#","#"],"supportedScopeTypes":["owner","repository",""]},{"id":"teams","endpoint":"/command_palette/teams","type":"remote","debounce":200,"supportedModes":["@",""],"supportedScopeTypes":["owner"]},{"id":"name_with_owner_repository","endpoint":"/command_palette/name_with_owner_repository","type":"remote","debounce":200,"supportedModes":["@","@","",""],"supportedScopeTypes":["","owner"]}],"modes":[{"character":"#","placeholder":"Search issues and pull requests","scopeTypes":[""]},{"character":"#","placeholder":"Search issues, pull requests, discussions, and projects","scopeTypes":["owner","repository"]},{"character":"!","placeholder":"Search projects","scopeTypes":["owner","repository"]},{"character":"@","placeholder":"Search or jump to a user, organization, or repository","scopeTypes":[""]},{"character":"@","placeholder":"Search or jump to a repository","scopeTypes":["owner"]},{"character":"/","placeholder":"Search files","scopeTypes":["repository"]},{"character":"?","placeholder":""},{"character":"\u003e","placeholder":"Run a command"},{"character":"","placeholder":"Search or jump to...","scopeTypes":[""]},{"character":"","placeholder":"Search or jump to...","scopeTypes":["owner"]},{"character":"*","placeholder":"Search or jump to...","scopeTypes":["","owner","repository"]}],"resultGroups":[{"id":"top","title":"Top result","hint":"","limits":{},"defaultPriority":0},{"id":"commands","title":"Commands","hint":"Type \u003e to filter","limits":{"static_items_page":50,"issue":50,"pull_request":50,"discussion":50},"defaultPriority":1},{"id":"global_commands","title":"Global Commands","hint":"Type \u003e to filter","limits":{"issue":0,"pull_request":0,"discussion":0},"defaultPriority":2},{"id":"this_page","title":"This Page","hint":"","limits":{},"defaultPriority":3},{"id":"files","title":"Files","hint":"","limits":{},"defaultPriority":4},{"id":"default","title":"Default","hint":"","limits":{"static_items_page":50},"defaultPriority":5},{"id":"pages","title":"Pages","hint":"","limits":{"repository":10},"defaultPriority":6},{"id":"access_policies","title":"Access Policies","hint":"","limits":{},"defaultPriority":7},{"id":"organizations","title":"Organizations","hint":"","limits":{},"defaultPriority":8},{"id":"repositories","title":"Repositories","hint":"","limits":{},"defaultPriority":9},{"id":"references","title":"Issues, pull requests, and discussions","hint":"Type # to filter","limits":{},"defaultPriority":10},{"id":"teams","title":"Teams","hint":"","limits":{},"defaultPriority":11},{"id":"users","title":"Users","hint":"","limits":{},"defaultPriority":12},{"id":"memex_projects","title":"Projects","hint":"","limits":{},"defaultPriority":13},{"id":"footer","title":"Footer","hint":"","limits":{},"defaultPriority":15},{"id":"modes_help","title":"Modes","hint":"","limits":{},"defaultPriority":16},{"id":"filters_help","title":"Use filters in issues, pull requests, discussions, and projects","hint":"","limits":{},"defaultPriority":17}],"helpItems":[{"title":"Search for issues and pull requests","group":"modes_help","prefix":"#","hint":"#","scopeTypes":[""]},{"title":"Search for issues, pull requests, discussions, and projects","group":"modes_help","prefix":"#","hint":"#","scopeTypes":["owner","repository"]},{"title":"Search for organizations, repositories, and users","group":"modes_help","prefix":"@","hint":"@","scopeTypes":[""]},{"title":"Search for projects","group":"modes_help","prefix":"!","hint":"!","scopeTypes":["owner","repository"]},{"title":"Search for files","group":"modes_help","prefix":"/","hint":"/","scopeTypes":["repository"]},{"title":"Search your issues, pull requests, and discussions","group":"filters_help","prefix":"# author:@me","hint":"# author:@me"},{"title":"Filter to pull requests","group":"filters_help","prefix":"# is:pr","hint":"# is:pr"},{"title":"Filter to issues","group":"filters_help","prefix":"# is:issue","hint":"# is:issue"},{"title":"Filter to discussions","group":"filters_help","prefix":"# is:discussion","hint":"# is:discussion","scopeTypes":["owner","repository"]},{"title":"Filter to projects","group":"filters_help","prefix":"# is:project","hint":"# is:project","scopeTypes":["owner","repository"]},{"title":"Filter to open issues, pull requests, and discussions","group":"filters_help","prefix":"# is:open","hint":"# is:open"}],"tips":[{"title":"to search pull requests","prefix":"#","scopeTypes":["","owner","repository"]},{"title":"to search issues","prefix":"#","scopeTypes":["","owner","repository"]},{"title":"to search discussions","prefix":"#","scopeTypes":["owner","repository"]},{"title":"to search projects","prefix":"!","scopeTypes":["owner","repository"]},{"title":"to search teams","prefix":"@","scopeTypes":["owner"]},{"title":"to search people and organizations","prefix":"@","scopeTypes":[""]},{"title":"Go to your accessibility settings to change your keyboard shortcuts","scopeTypes":["","owner","repository"]},{"title":"Type author:@me to search your content","mode":"#","scopeTypes":["","owner","repository"]},{"title":"Type is:pr to filter to pull requests","mode":"#","scopeTypes":["","owner","repository"]},{"title":"Type is:issue to filter to issues","mode":"#","scopeTypes":["","owner","repository"]},{"title":"Type is:project to filter to projects","mode":"#","scopeTypes":["owner","repository"]},{"title":"Type is:open to filter to open content","mode":"#","scopeTypes":["","owner","repository"]}]},"rootCatalog":{"copilot":true,"explore":true}},"enterpriseBar":{"show":false},"globalTransactionalMessage":[],"ipmNudgeDelivery":{"mode":"legacy"},"payloadsUrl":"/_global-navigation/payloads.json?can_toggle_site_admin_and_employee_status=0\u0026is_admin_mode_on=0\u0026is_ui_opted_out=0\u0026show_ui_opt_out=0\u0026v=9","contextRegionUrl":"/_global-navigation/context-region.json"}}</script>
+  <div data-target="react-partial.reactRoot"><link rel="preload" as="image" href="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/206176679"><header aria-label="Global navigation menu" data-telemetry-action="global.header.region" data-component="Stack" class="GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6" data-gap="none" data-direction="vertical" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="none"><div data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="center" data-padding="none"><div data-testid="top-nav-left" data-component="Stack" class="left__VBt0gv prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><div data-loading-wrapper="true"><button data-component="IconButton" type="button" aria-haspopup="dialog" data-telemetry-action="global.nav.open_menu" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_1b9_" fdprocessedid="5kqkgn"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-three-bars" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1 2.75A.75.75 0 0 1 1.75 2h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 2.75Zm0 5A.75.75 0 0 1 1.75 7h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 7.75ZM1.75 12h12.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5Z"></path></svg></button></div><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="se" data-component="Tooltip" aria-hidden="true" id="_R_1b9_" popover="auto" style="top: 52px; left: 16px;">Open menu</span><div class="d-none"></div><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderHome__5NxwyK prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_1j9_" href="https://github.com/" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-mark-github" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_R_1j9_">Homepage <span class="prc-src-InternalVisuallyHidden-2YaI6">(<!-- -->g then d<!-- -->)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">g</span><span aria-hidden="true">G</span></span><span class="prc-src-InternalVisuallyHidden-2YaI6">then</span> <span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">d</span><span aria-hidden="true">D</span></span></kbd></span></span><div class="d-none"></div></div><div data-testid="top-nav-center" data-component="Stack" class="center__f1ujjY prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="stretch" data-wrap="nowrap" data-justify="start" data-padding="normal"><span hidden="" data-crumbs-take-phone-room=""></span><nav class="contextRegion__Wb1-GR prc-Breadcrumbs-BreadcrumbsBase-3Gb-B" aria-label="Breadcrumbs" data-overflow="menu" data-variant="normal" data-component="Breadcrumbs" data-hydrated=""><ol class="prc-Breadcrumbs-BreadcrumbsList-BKjpe" data-narrow-collapse=""><li class="prc-Breadcrumbs-BreadcrumbsItem-L-Xrs" data-overflow-menu=""><div class="prc-Breadcrumbs-MenuDetails-JOGTj" data-component="Breadcrumbs.MenuItem"><button data-component="IconButton" type="button" aria-haspopup="true" aria-expanded="false" class="prc-Button-ButtonBase-9n-Xk prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="small" data-variant="invisible" aria-labelledby="_R_56d9_" fdprocessedid="ppwftu"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-kebab-horizontal" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="e" data-component="Tooltip" aria-hidden="true" id="_R_56d9_" popover="auto">2 more breadcrumb items</span></div><span class="prc-Breadcrumbs-ItemSeparator-kjXqh"><svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.956 1.27994L6.06418 14.7201L5 14.7201L9.89181 1.27994L10.956 1.27994Z" fill="currentcolor"></path></svg></span></li><li class="prc-Breadcrumbs-BreadcrumbsItem-L-Xrs" data-index="0" data-collapsed=""><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="https://github.com/Atul766" data-discover="true"><span class="">Atul766</span></a><span class="prc-Breadcrumbs-ItemSeparator-kjXqh"><svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.956 1.27994L6.06418 14.7201L5 14.7201L9.89181 1.27994L10.956 1.27994Z" fill="currentcolor"></path></svg></span></li><li class="prc-Breadcrumbs-BreadcrumbsItem-L-Xrs" data-index="1" data-collapsed=""><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="https://github.com/users/Atul766/projects" data-discover="true"><span class="">Projects</span></a><span class="prc-Breadcrumbs-ItemSeparator-kjXqh"><svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.956 1.27994L6.06418 14.7201L5 14.7201L9.89181 1.27994L10.956 1.27994Z" fill="currentcolor"></path></svg></span></li><li class="prc-Breadcrumbs-BreadcrumbsItem-L-Xrs" data-index="2"><a class="contextCrumb__Q8nET8 prc-Breadcrumbs-Item-jcraJ" data-component="Breadcrumbs.Item" href="https://github.com/users/Atul766/projects/2" data-discover="true"><span class="contextCrumbLast__l2P28s">@Atul766's untitled project</span></a><span class="prc-Breadcrumbs-ItemSeparator-kjXqh"><svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.956 1.27994L6.06418 14.7201L5 14.7201L9.89181 1.27994L10.956 1.27994Z" fill="currentcolor"></path></svg></span></li></ol></nav><div class="searchButtonGroup__lia0l0 foldsCommandPalette__islrnv prc-ButtonGroup-ButtonGroup-vFUrY" data-component="ButtonGroup"><div class="prc-ButtonGroup-Item-PqvDl"><button data-component="Button" type="button" aria-label="Open quick search dialog, type / to search" data-telemetry-action="global.header.open_search" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU searchButton__6Ru-S-" data-loading="false" data-size="medium" data-variant="invisible" fdprocessedid="p6dm86"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-search" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3"><span class="placeholder__MIdoN6 text__t7BSCl value__JUFO_5">Type <kbd class="kbd__Qnh9QU">/</kbd> to search</span></span></span></button></div><div class="prc-ButtonGroup-Item-PqvDl"><button data-component="IconButton" type="button" data-telemetry-action="global.header.open_command_palette" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU js-activate-command-palette compactAction__Bxg7ql prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_2b_" id="global-nav-command-palette-button" fdprocessedid="sdl5dg"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-command-palette" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m6.354 8.04-4.773 4.773a.75.75 0 1 0 1.061 1.06L7.945 8.57a.75.75 0 0 0 0-1.06L2.642 2.206a.75.75 0 0 0-1.06 1.061L6.353 8.04ZM8.75 11.5a.75.75 0 0 0 0 1.5h5.5a.75.75 0 0 0 0-1.5h-5.5Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_2b_">Command palette<span class="prc-src-InternalVisuallyHidden-2YaI6">(control k)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">k</span><span aria-hidden="true">K</span></span></kbd></span></span></div></div><div class="d-none"></div></div><div data-testid="top-nav-right" data-component="Stack" class="right__5m36ST rightWithResponsiveCreateButton__JePGAt prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="normal"><div data-testid="top-bar-actions" data-component="Stack" class="prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="none"><div class="NarrowLeadingSpace__EuAHbg FoldsIntoMoreMenu__qUg6u4"><div class="Wrapper__gliA6s"><div class="prc-ButtonGroup-ButtonGroup-vFUrY" data-component="ButtonGroup"><div class="prc-ButtonGroup-Item-PqvDl"><div style="display:contents"><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU compactAction__Bxg7ql prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_25_" id="copilot-chat-header-button" href="https://github.com/copilot" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-copilot" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M7.998 15.035c-4.562 0-7.873-2.914-7.998-3.749V9.338c.085-.628.677-1.686 1.588-2.065.013-.07.024-.143.036-.218.029-.183.06-.384.126-.612-.201-.508-.254-1.084-.254-1.656 0-.87.128-1.769.693-2.484.579-.733 1.494-1.124 2.724-1.261 1.206-.134 2.262.034 2.944.765.05.053.096.108.139.165.044-.057.094-.112.143-.165.682-.731 1.738-.899 2.944-.765 1.23.137 2.145.528 2.724 1.261.566.715.693 1.614.693 2.484 0 .572-.053 1.148-.254 1.656.066.228.098.429.126.612.012.076.024.148.037.218.924.385 1.522 1.471 1.591 2.095v1.872c0 .766-3.351 3.795-8.002 3.795Zm0-1.485c2.28 0 4.584-1.11 5.002-1.433V7.862l-.023-.116c-.49.21-1.075.291-1.727.291-1.146 0-2.059-.327-2.71-.991A3.222 3.222 0 0 1 8 6.303a3.24 3.24 0 0 1-.544.743c-.65.664-1.563.991-2.71.991-.652 0-1.236-.081-1.727-.291l-.023.116v4.255c.419.323 2.722 1.433 5.002 1.433ZM6.762 2.83c-.193-.206-.637-.413-1.682-.297-1.019.113-1.479.404-1.713.7-.247.312-.369.789-.369 1.554 0 .793.129 1.171.308 1.371.162.181.519.379 1.442.379.853 0 1.339-.235 1.638-.54.315-.322.527-.827.617-1.553.117-.935-.037-1.395-.241-1.614Zm4.155-.297c-1.044-.116-1.488.091-1.681.297-.204.219-.359.679-.242 1.614.091.726.303 1.231.618 1.553.299.305.784.54 1.638.54.922 0 1.28-.198 1.442-.379.179-.2.308-.578.308-1.371 0-.765-.123-1.242-.37-1.554-.233-.296-.693-.587-1.713-.7Z"></path><path d="M6.25 9.037a.75.75 0 0 1 .75.75v1.501a.75.75 0 0 1-1.5 0V9.787a.75.75 0 0 1 .75-.75Zm4.25.75v1.501a.75.75 0 0 1-1.5 0V9.787a.75.75 0 0 1 1.5 0Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_25_" popover="auto">Chat with Copilot</span></div></div><div class="prc-ButtonGroup-Item-PqvDl"><div class="d-none"></div><button data-component="ActionMenu.Button" type="button" aria-label="Open Copilot…" data-telemetry-action="global.copilot_menu.open_menu" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU CopilotMenu__oPrKz5 hide-sm hide-md" data-loading="false" data-size="medium" data-variant="invisible" id="_R_52if9_" style="anchor-name: --anchored-overlay-anchor-_R_t2if9H1_;"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-copilot" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.998 15.035c-4.562 0-7.873-2.914-7.998-3.749V9.338c.085-.628.677-1.686 1.588-2.065.013-.07.024-.143.036-.218.029-.183.06-.384.126-.612-.201-.508-.254-1.084-.254-1.656 0-.87.128-1.769.693-2.484.579-.733 1.494-1.124 2.724-1.261 1.206-.134 2.262.034 2.944.765.05.053.096.108.139.165.044-.057.094-.112.143-.165.682-.731 1.738-.899 2.944-.765 1.23.137 2.145.528 2.724 1.261.566.715.693 1.614.693 2.484 0 .572-.053 1.148-.254 1.656.066.228.098.429.126.612.012.076.024.148.037.218.924.385 1.522 1.471 1.591 2.095v1.872c0 .766-3.351 3.795-8.002 3.795Zm0-1.485c2.28 0 4.584-1.11 5.002-1.433V7.862l-.023-.116c-.49.21-1.075.291-1.727.291-1.146 0-2.059-.327-2.71-.991A3.222 3.222 0 0 1 8 6.303a3.24 3.24 0 0 1-.544.743c-.65.664-1.563.991-2.71.991-.652 0-1.236-.081-1.727-.291l-.023.116v4.255c.419.323 2.722 1.433 5.002 1.433ZM6.762 2.83c-.193-.206-.637-.413-1.682-.297-1.019.113-1.479.404-1.713.7-.247.312-.369.789-.369 1.554 0 .793.129 1.171.308 1.371.162.181.519.379 1.442.379.853 0 1.339-.235 1.638-.54.315-.322.527-.827.617-1.553.117-.935-.037-1.395-.241-1.614Zm4.155-.297c-1.044-.116-1.488.091-1.681.297-.204.219-.359.679-.242 1.614.091.726.303 1.231.618 1.553.299.305.784.54 1.638.54.922 0 1.28-.198 1.442-.379.179-.2.308-.578.308-1.371 0-.765-.123-1.242-.37-1.554-.233-.296-.693-.587-1.713-.7Z"></path><path d="M6.25 9.037a.75.75 0 0 1 .75.75v1.501a.75.75 0 0 1-1.5 0V9.787a.75.75 0 0 1 .75-.75Zm4.25.75v1.501a.75.75 0 0 1-1.5 0V9.787a.75.75 0 0 1 1.5 0Z"></path></svg></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></div></div></div><div class="CopilotChatContainer__mMUlaZ" data-testid="copilot-immersive-embedded-header-button"></div><div class="itemDivider__evIUv4 hide-sm hide-md"></div><button data-component="ActionMenu.Button" type="button" data-telemetry-action="global.create_menu.open_menu" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk actionMenuButton__N7yYcY responsiveCreateMenu__PjQjPd hide-sm" data-loading="false" data-size="medium" data-variant="invisible" aria-labelledby="global-create-menu-tooltip-_R_6f9_" id="_R_mf9_" style="anchor-name: --anchored-overlay-anchor-_R_bmf9H1_;" fdprocessedid="0ccptj"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-plus" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg></span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="global-create-menu-tooltip-_R_6f9_" popover="auto">Create new...</span><div data-component="Stack" class="hide-sm hide-md prc-Stack-Stack-UQ9k6" data-gap="condensed" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="none"><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_2of9_" href="https://github.com/issues" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-opened" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_R_2of9_">All issues<span class="prc-src-InternalVisuallyHidden-2YaI6">(<!-- -->g then i<!-- -->)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">g</span><span aria-hidden="true">G</span></span><span class="prc-src-InternalVisuallyHidden-2YaI6">then</span> <span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">i</span><span aria-hidden="true">I</span></span></kbd></span></span><div class="d-none"></div><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_38f9_" href="https://github.com/pulls" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-git-pull-request" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_R_38f9_">All pull requests<span class="prc-src-InternalVisuallyHidden-2YaI6">(<!-- -->g then p<!-- -->)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">g</span><span aria-hidden="true">G</span></span><span class="prc-src-InternalVisuallyHidden-2YaI6">then</span> <span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">p</span><span aria-hidden="true">P</span></span></kbd></span></span><div class="d-none"></div><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_3of9_" href="https://github.com/repos" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-repo" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_R_3of9_" popover="auto">All repositories</span><div class="d-none"></div></div></div><a data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU compactAction__Bxg7ql prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_an9_" id="global-nav-notifications-button" href="https://github.com/notifications" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-inbox" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M2.8 2.06A1.75 1.75 0 0 1 4.41 1h7.18c.7 0 1.333.417 1.61 1.06l2.74 6.395c.04.093.06.194.06.295v4.5A1.75 1.75 0 0 1 14.25 15H1.75A1.75 1.75 0 0 1 0 13.25v-4.5c0-.101.02-.202.06-.295Zm1.61.44a.25.25 0 0 0-.23.152L1.887 8H4.75a.75.75 0 0 1 .6.3L6.625 10h2.75l1.275-1.7a.75.75 0 0 1 .6-.3h2.863L11.82 2.652a.25.25 0 0 0-.23-.152Zm10.09 7h-2.875l-1.275 1.7a.75.75 0 0 1-.6.3h-3.5a.75.75 0 0 1-.6-.3L4.375 9.5H1.5v3.75c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_R_an9_">You have no unread notifications<span class="prc-src-InternalVisuallyHidden-2YaI6">(<!-- -->g then n<!-- -->)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">g</span><span aria-hidden="true">G</span></span><span class="prc-src-InternalVisuallyHidden-2YaI6">then</span> <span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">n</span><span aria-hidden="true">N</span></span></kbd></span></span><div class="d-none"></div><button data-component="IconButton" type="button" data-telemetry-action="global.header.open_more_actions" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk appHeaderButton__sQ5HIU moreActionsButton__khfrA5 prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_3sn9_" id="global-nav-more-actions-button" style="anchor-name: --anchored-overlay-anchor-_R_sn9H1_;"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-chevron-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align:text-bottom"><path d="M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_R_3sn9_" popover="auto">More actions</span><div class="container__hAdIgW"><button data-component="IconButton" type="button" aria-haspopup="menu" data-login="Atul766" class="prc-Button-ButtonBase-9n-Xk anchor__zXCwGI prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_R_av9_" fdprocessedid="fevlf"><img data-component="Avatar" class="prc-Avatar-Avatar-0xaUi" alt="Atul Sharma" width="32" height="32" style="--avatarSize-regular:32px" src="./Settings · @Atul766's  Client–Server Communication — Web Demo_files/206176679" data-testid="github-avatar"></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_R_av9_" popover="auto">Open user navigation menu</span></div></div></div></header></div>
+</react-partial>
+
+
+
+
+      
+        <div hidden="hidden" data-view-component="true" class="js-stale-session-flash stale-session-flash flash flash-warn flash-full">
+  
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-alert">
+    <path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path>
+</svg>
+          <span class="js-stale-session-flash-signed-in" hidden="">You signed in with another tab or window. <a class="Link--inTextBlock" href="https://github.com/users/Atul766/projects/2/settings">Reload</a> to refresh your session.</span>
+          <span class="js-stale-session-flash-signed-out" hidden="">You signed out in another tab or window. <a class="Link--inTextBlock" href="https://github.com/users/Atul766/projects/2/settings">Reload</a> to refresh your session.</span>
+          <span class="js-stale-session-flash-switched" hidden="">You switched accounts on another tab or window. <a class="Link--inTextBlock" href="https://github.com/users/Atul766/projects/2/settings">Reload</a> to refresh your session.</span>
+
+    <button id="icon-button-ac26761d-f5c2-4a2b-a46b-dfe6b6b153ae" aria-labelledby="tooltip-45cb6186-4aee-4c77-9a21-368eddfcdfa7" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg>
+</button><tool-tip id="tooltip-45cb6186-4aee-4c77-9a21-368eddfcdfa7" for="icon-button-ac26761d-f5c2-4a2b-a46b-dfe6b6b153ae" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute" aria-hidden="true" role="tooltip"><template shadowrootmode="open"><style>
+      :host {
+        --tooltip-top: var(--tool-tip-position-top, 0);
+        --tooltip-left: var(--tool-tip-position-left, 0);
+        padding: var(--overlay-paddingBlock-condensed) var(--overlay-padding-condensed) !important;
+        font: var(--text-body-shorthand-small);
+        color: var(--tooltip-fgColor, var(--fgColor-onEmphasis)) !important;
+        text-align: center;
+        text-decoration: none;
+        text-shadow: none;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: break-word;
+        white-space: pre;
+        background: var(--tooltip-bgColor, var(--bgColor-emphasis)) !important;
+        border-radius: var(--borderRadius-medium);
+        border: 0 !important;
+        opacity: 0;
+        max-width: min(var(--overlay-width-small), 100vw);
+        word-wrap: break-word;
+        white-space: normal;
+        width: max-content !important;
+        inset: var(--tooltip-top) auto auto var(--tooltip-left) !important;
+        overflow: visible !important;
+        text-wrap: balance;
+      }
+
+      :host(:is(.tooltip-n, .tooltip-nw, .tooltip-ne)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) - var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(:is(.tooltip-s, .tooltip-sw, .tooltip-se)) {
+        --tooltip-top: calc(var(--tool-tip-position-top, 0) + var(--overlay-offset, 0.25rem));
+        --tooltip-left: var(--tool-tip-position-left);
+      }
+
+      :host(.tooltip-w) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) - var(--overlay-offset, 0.25rem));
+      }
+
+      :host(.tooltip-e) {
+        --tooltip-top: var(--tool-tip-position-top);
+        --tooltip-left: calc(var(--tool-tip-position-left, 0) + var(--overlay-offset, 0.25rem));
+      }
+
+      :host:after{
+        position: absolute;
+        display: block;
+        right: 0;
+        left: 0;
+        height: var(--overlay-offset, 0.25rem);
+        content: "";
+      }
+
+      :host(.tooltip-s):after,
+      :host(.tooltip-se):after,
+      :host(.tooltip-sw):after {
+        bottom: 100%
+      }
+
+      :host(.tooltip-n):after,
+      :host(.tooltip-ne):after,
+      :host(.tooltip-nw):after {
+        top: 100%;
+      }
+
+      @keyframes tooltip-appear {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      :host(:popover-open),
+      :host(:popover-open):before {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      :host(.\:popover-open) {
+        animation-name: tooltip-appear;
+        animation-duration: .1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+      }
+
+      @media (forced-colors: active) {
+        :host {
+          outline: solid 1px transparent;
+        }
+
+        :host:before {
+          display: none;
+        }
+      }
+    </style><slot></slot></template>Dismiss alert</tool-tip>
+
+
+  
+</div>
+          
+
+          
+            
+
+            
+    </div>
+
+  <div id="start-of-content" class="show-on-focus"></div>
+
+
+
+
+
+
+
+
+    <div id="js-flash-container" class="flash-container" data-turbo-replace="">
+
+
+
+
+
+  <template class="js-flash-template"></template>
+</div>
+
+
+    
+  <notification-shelf-watcher data-base-url="https://github.com/notifications/beta/shelf" data-channel="eyJjIjoibm90aWZpY2F0aW9uLWNoYW5nZWQ6MjA2MTc2Njc5IiwidCI6MTc5NzUwNDk3MX0=--55ec496a151013642d58bfd4abc842038359a71158027c2b27f1aa49db939a0b" data-view-component="true" class="js-socket-channel" data-refresh-delay="500" data-catalyst="" data-throttle-delay="5000"></notification-shelf-watcher>
+  <div hidden="" data-initial="" data-target="notification-shelf-watcher.placeholder"></div>
+
+
+
+
+
+  <div class="application-main d-flex flex-auto flex-column" data-commit-hovercards-enabled="" data-discussion-hovercards-enabled="" data-issue-and-pr-hovercards-enabled="" data-project-hovercards-enabled="" style="overflow: hidden;">
+        <div class="d-flex flex-column flex-auto height-full" id="js-repo-pjax-container">
+    
+
+    <div class="color-bg-inset">
+      
+    </div>
+    <projects-v2 id="memex-root" class="d-flex flex-column flex-1" style="overflow: hidden;" data-current-theme-color-scheme="dark"><div data-component="BaseStyles" class="prc-src-BaseStyles-aopSS" data-portal-root="true" style="display: contents;"><span hidden="" class="js-socket-channel"></span><div class="d-none"></div><span hidden="" class="js-socket-channel" data-channel="eyJjIjoibWVtZXg6Mjk0MDk5NzAiLCJ0IjoxNzk3NTA0OTcxfQ==--2c1ed84e3e9177555a41a03ad81cc0704ed860319af017cbd96d3b7ec6024497"></span><span hidden="" class="js-socket-channel" data-channel="eyJjIjoibWVtZXg6Mjk0MDk5NzAiLCJ0IjoxNzk3NTA0OTcxfQ==--2c1ed84e3e9177555a41a03ad81cc0704ed860319af017cbd96d3b7ec6024497"></span><div role="navigation" aria-label="Project" class="topBar__uq_wTN topBarWithBorder__Kto7sU"><div class="Box__R3qIOY"><a data-turbo="false" aria-label="Return to project view" href="https://github.com/users/Atul766/projects/2/views/1" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-arrow-left Octicon__Ax4Exl" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M10.78 19.03a.75.75 0 0 1-1.06 0l-6.25-6.25a.75.75 0 0 1 0-1.06l6.25-6.25a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L5.81 11.5h14.44a.75.75 0 0 1 0 1.5H5.81l4.97 4.97a.75.75 0 0 1 0 1.06Z"></path></svg></a><h1 class="Heading__cYvq9z prc-Heading-Heading-MtWFE" data-component="Heading">Settings</h1></div><div style="flex: 1 1 0%;"></div><div class="topBarActions__fJTrI6"><div class="ButtonGroup__eP6InY prc-ButtonGroup-ButtonGroup-vFUrY" data-component="ButtonGroup"><div class="prc-ButtonGroup-Item-PqvDl"><a data-turbo="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk Button_1__4CDQoz hide-md hide-lg hide-xl prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="default" aria-labelledby="_r_2d_" href="https://github.com/users/Atul766/projects/2/insights" data-discover="true"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_2d_" popover="auto">Insights</span><a data-turbo="false" data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk Button_1__4CDQoz hide-sm" data-loading="false" data-size="medium" data-variant="default" href="https://github.com/users/Atul766/projects/2/insights" data-discover="true"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-graph" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3">Insights</span></span></a></div><div class="prc-ButtonGroup-Item-PqvDl"><a data-turbo="false" data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk Button_1__4CDQoz" data-loading="false" data-size="medium" data-variant="default" data-has-count="true" aria-labelledby="_r_2g_" href="https://github.com/users/Atul766/projects/2/workflows" data-discover="true"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-workflow" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M0 1.75C0 .784.784 0 1.75 0h3.5C6.216 0 7 .784 7 1.75v3.5A1.75 1.75 0 0 1 5.25 7H4v4a1 1 0 0 0 1 1h4v-1.25C9 9.784 9.784 9 10.75 9h3.5c.966 0 1.75.784 1.75 1.75v3.5A1.75 1.75 0 0 1 14.25 16h-3.5A1.75 1.75 0 0 1 9 14.25v-.75H5A2.5 2.5 0 0 1 2.5 11V7h-.75A1.75 1.75 0 0 1 0 5.25Zm1.75-.25a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Zm9 9a.25.25 0 0 0-.25.25v3.5c0 .138.112.25.25.25h3.5a.25.25 0 0 0 .25-.25v-3.5a.25.25 0 0 0-.25-.25Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3"><span class="hide-sm">Workflows</span></span><span data-component="trailingVisual" class="prc-Button-VisualWrap-E4cnq"><span aria-hidden="true" data-variant="secondary" data-component="ButtonCounter" class="prc-Button-CounterLabel-5hAs4 prc-CounterLabel-CounterLabel-X-kRU">6</span><span class="prc-VisuallyHidden-VisuallyHidden-Q0qSB">&nbsp;(6)</span></span></span></a><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="sw" data-component="Tooltip" aria-hidden="true" id="_r_2g_" popover="auto">Workflows (6 enabled)</span></div></div><div class="ButtonGroup__eP6InY prc-ButtonGroup-ButtonGroup-vFUrY" data-component="ButtonGroup"><div class="prc-ButtonGroup-Item-PqvDl"><button data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk Button_1__4CDQoz prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="default" aria-labelledby="_r_2i_" fdprocessedid="sf8bab" style="anchor-name: --anchored-overlay-anchor-_r_2m_;"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-kebab-horizontal" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_2i_" popover="auto">View more options</span></div></div></div></div><div class="BaseSettingsPage__CerwZX"><div class="prc-PageLayout-PageLayoutRoot--KH-d PageLayout__tNk40o" data-component="PageLayout" style="--spacing: var(--spacing-normal);"><div class="prc-PageLayout-PageLayoutWrapper-2BhU2" data-width="full"><div class="prc-PageLayout-PageLayoutContent-BneH9"><div class="prc-PageLayout-PaneWrapper-pHPop Pane__1K_yoT" data-is-hidden="false" data-position="start" style="--offset-header: 0px; --spacing-row: var(--spacing-normal); --spacing-column: var(--spacing-normal);"><div class="prc-PageLayout-HorizontalDivider-JLVqp prc-PageLayout-PaneHorizontalDivider-9tbnE" data-component="PageLayout.HorizontalDivider" data-variant-narrow="none" data-variant-regular="none" data-position="start" style="--spacing-divider: var(--spacing-normal); --spacing: var(--spacing-normal);"></div><div class="prc-PageLayout-Pane-AyzHK" data-component="PageLayout.Pane" style="--spacing: var(--spacing-none); --pane-min-width: 256px; --pane-max-width: calc(100vw - var(--pane-max-width-diff)); --pane-width-size: var(--pane-width-medium); --pane-width: 296px;"><h2 class="sr-only prc-Heading-Heading-MtWFE" data-component="Heading" id="settings-side-nav-label">Project settings menu</h2><nav aria-labelledby="settings-side-nav-label" data-component="NavList"><ul class="prc-ActionList-ActionList-rPFF2" data-component="ActionList" data-dividers="false" data-variant="inset"><li data-component="ActionList.Item" data-active="true" data-has-description="false" class="prc-ActionList-ActionListItem-So4vC"><a data-turbo="false" data-component="NavList.Item" tabindex="0" aria-labelledby="_r_2r_--label" id="_r_2r_" data-size="medium" aria-current="page" class="prc-ActionList-ActionListContent-KBb8- prc-Link-Link-9ZwDx selected" href="https://github.com/users/Atul766/projects/2/settings" data-discover="true" style="--subitem-depth: 0;"><span class="prc-ActionList-Spacer-4tR2m"></span><span class="prc-ActionList-LeadingVisual-NBr28 prc-ActionList-VisualWrap-bdCsS" data-component="ActionList.LeadingVisual"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-gear" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 0a8.2 8.2 0 0 1 .701.031C9.444.095 9.99.645 10.16 1.29l.288 1.107c.018.066.079.158.212.224.231.114.454.243.668.386.123.082.233.09.299.071l1.103-.303c.644-.176 1.392.021 1.82.63.27.385.506.792.704 1.218.315.675.111 1.422-.364 1.891l-.814.806c-.049.048-.098.147-.088.294.016.257.016.515 0 .772-.01.147.038.246.088.294l.814.806c.475.469.679 1.216.364 1.891a7.977 7.977 0 0 1-.704 1.217c-.428.61-1.176.807-1.82.63l-1.102-.302c-.067-.019-.177-.011-.3.071a5.909 5.909 0 0 1-.668.386c-.133.066-.194.158-.211.224l-.29 1.106c-.168.646-.715 1.196-1.458 1.26a8.006 8.006 0 0 1-1.402 0c-.743-.064-1.289-.614-1.458-1.26l-.289-1.106c-.018-.066-.079-.158-.212-.224a5.738 5.738 0 0 1-.668-.386c-.123-.082-.233-.09-.299-.071l-1.103.303c-.644.176-1.392-.021-1.82-.63a8.12 8.12 0 0 1-.704-1.218c-.315-.675-.111-1.422.363-1.891l.815-.806c.05-.048.098-.147.088-.294a6.214 6.214 0 0 1 0-.772c.01-.147-.038-.246-.088-.294l-.815-.806C.635 6.045.431 5.298.746 4.623a7.92 7.92 0 0 1 .704-1.217c.428-.61 1.176-.807 1.82-.63l1.102.302c.067.019.177.011.3-.071.214-.143.437-.272.668-.386.133-.066.194-.158.211-.224l.29-1.106C6.009.645 6.556.095 7.299.03 7.53.01 7.764 0 8 0Zm-.571 1.525c-.036.003-.108.036-.137.146l-.289 1.105c-.147.561-.549.967-.998 1.189-.173.086-.34.183-.5.29-.417.278-.97.423-1.529.27l-1.103-.303c-.109-.03-.175.016-.195.045-.22.312-.412.644-.573.99-.014.031-.021.11.059.19l.815.806c.411.406.562.957.53 1.456a4.709 4.709 0 0 0 0 .582c.032.499-.119 1.05-.53 1.456l-.815.806c-.081.08-.073.159-.059.19.162.346.353.677.573.989.02.03.085.076.195.046l1.102-.303c.56-.153 1.113-.008 1.53.27.161.107.328.204.501.29.447.222.85.629.997 1.189l.289 1.105c.029.109.101.143.137.146a6.6 6.6 0 0 0 1.142 0c.036-.003.108-.036.137-.146l.289-1.105c.147-.561.549-.967.998-1.189.173-.086.34-.183.5-.29.417-.278.97-.423 1.529-.27l1.103.303c.109.029.175-.016.195-.045.22-.313.411-.644.573-.99.014-.031.021-.11-.059-.19l-.815-.806c-.411-.406-.562-.957-.53-1.456a4.709 4.709 0 0 0 0-.582c-.032-.499.119-1.05.53-1.456l.815-.806c.081-.08.073-.159.059-.19a6.464 6.464 0 0 0-.573-.989c-.02-.03-.085-.076-.195-.046l-1.102.303c-.56.153-1.113.008-1.53-.27a4.44 4.44 0 0 0-.501-.29c-.447-.222-.85-.629-.997-1.189l-.289-1.105c-.029-.11-.101-.143-.137-.146a6.6 6.6 0 0 0-1.142 0ZM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM9.5 8a1.5 1.5 0 1 0-3.001.001A1.5 1.5 0 0 0 9.5 8Z"></path></svg></span><span class="prc-ActionList-ActionListSubContent-gKsFp" data-component="ActionList.Item--DividerContainer"><span id="_r_2r_--label" class="prc-ActionList-ItemLabel-81ohH" data-component="ActionList.Item.Label">Project settings</span></span></a></li><li data-component="ActionList.Item" data-has-description="false" class="prc-ActionList-ActionListItem-So4vC"><a data-turbo="false" data-component="NavList.Item" tabindex="0" aria-labelledby="_r_2s_--label" id="_r_2s_" data-size="medium" class="prc-ActionList-ActionListContent-KBb8- prc-Link-Link-9ZwDx" href="https://github.com/users/Atul766/projects/2/settings/access" data-discover="true" style="--subitem-depth: 0;"><span class="prc-ActionList-Spacer-4tR2m"></span><span class="prc-ActionList-LeadingVisual-NBr28 prc-ActionList-VisualWrap-bdCsS" data-component="ActionList.LeadingVisual"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-people" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M2 5.5a3.5 3.5 0 1 1 5.898 2.549 5.508 5.508 0 0 1 3.034 4.084.75.75 0 1 1-1.482.235 4 4 0 0 0-7.9 0 .75.75 0 0 1-1.482-.236A5.507 5.507 0 0 1 3.102 8.05 3.493 3.493 0 0 1 2 5.5ZM11 4a3.001 3.001 0 0 1 2.22 5.018 5.01 5.01 0 0 1 2.56 3.012.749.749 0 0 1-.885.954.752.752 0 0 1-.549-.514 3.507 3.507 0 0 0-2.522-2.372.75.75 0 0 1-.574-.73v-.352a.75.75 0 0 1 .416-.672A1.5 1.5 0 0 0 11 5.5.75.75 0 0 1 11 4Zm-5.5-.5a2 2 0 1 0-.001 3.999A2 2 0 0 0 5.5 3.5Z"></path></svg></span><span class="prc-ActionList-ActionListSubContent-gKsFp" data-component="ActionList.Item--DividerContainer"><span id="_r_2s_--label" class="prc-ActionList-ItemLabel-81ohH" data-component="ActionList.Item.Label">Manage access</span></span></a></li><li class="prc-ActionList-Divider-taVfb" aria-hidden="true" data-component="ActionList.Divider"></li><li class="columnListNav__AJPq_u prc-ActionList-Group-lMIPQ" data-component="ActionList.Group"><div data-variant="subtle" data-has-trailing-action="" data-component="GroupHeadingWrap" class="prc-ActionList-GroupHeadingWrap-laXcX"><h3 class="prc-NavList-GroupHeading-mN50z prc-ActionList-GroupHeading-STzxi" id="_r_2t_" data-component="NavList.GroupHeading">Fields</h3><span class="prc-ActionList-GroupHeadingTrailingAction-jnb64"><span data-component="Stack" class="headingActions__iLs9nG prc-Stack-Stack-UQ9k6" data-direction="horizontal" data-align="center" data-wrap="nowrap" data-justify="start" data-padding="none"><button data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_2u_" fdprocessedid="w72g3"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-plus" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_2u_" popover="auto">Add field</span><button data-component="IconButton" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_33_" id="_r_30_" fdprocessedid="af4kx" style="anchor-name: --anchored-overlay-anchor-_r_32_;"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-kebab-horizontal" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_33_" popover="auto">Reorder fields</span></span></span></div><ul aria-labelledby="_r_2t_" class="prc-ActionList-GroupList-V5B3-"><li data-component="ActionList.Item" data-has-description="false" class="prc-ActionList-ActionListItem-So4vC"><a data-turbo="false" data-component="NavList.Item" tabindex="0" aria-labelledby="_r_35_--label" id="_r_35_" data-size="medium" class="prc-ActionList-ActionListContent-KBb8- prc-Link-Link-9ZwDx" href="https://github.com/users/Atul766/projects/2/settings/fields/Status" data-discover="true" style="--subitem-depth: 0;"><span class="prc-ActionList-Spacer-4tR2m"></span><span class="leadingVisual__6MIdsq prc-ActionList-LeadingVisual-NBr28 prc-ActionList-VisualWrap-bdCsS" data-component="ActionList.LeadingVisual"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-single-select" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m5.06 7.356 2.795 2.833c.08.081.21.081.29 0l2.794-2.833c.13-.131.038-.356-.145-.356H5.206c-.183 0-.275.225-.145.356Z"></path><path d="M1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 13.25 15H2.75A1.75 1.75 0 0 1 1 13.25Zm1.75-.25a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25V2.75a.25.25 0 0 0-.25-.25Z"></path></svg></span><span class="prc-ActionList-ActionListSubContent-gKsFp" data-component="ActionList.Item--DividerContainer"><span id="_r_35_--label" class="prc-ActionList-ItemLabel-81ohH" data-component="ActionList.Item.Label">Status</span></span></a></li><li data-component="ActionList.Item" data-has-description="false" class="prc-ActionList-ActionListItem-So4vC"><a data-turbo="false" data-component="NavList.Item" tabindex="0" aria-labelledby="_r_36_--label" id="_r_36_" data-size="medium" class="prc-ActionList-ActionListContent-KBb8- prc-Link-Link-9ZwDx" href="https://github.com/users/Atul766/projects/2/settings/fields/Sub-issues%20progress" data-discover="true" style="--subitem-depth: 0;"><span class="prc-ActionList-Spacer-4tR2m"></span><span class="leadingVisual__6MIdsq prc-ActionList-LeadingVisual-NBr28 prc-ActionList-VisualWrap-bdCsS" data-component="ActionList.LeadingVisual"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-issue-tracks" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M1.5 8a6.5 6.5 0 0 1 13 0A.75.75 0 0 0 16 8a8 8 0 1 0-8 8 .75.75 0 0 0 0-1.5A6.5 6.5 0 0 1 1.5 8Z"></path><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm1.5 1.75a.75.75 0 0 1 .75-.75h5a.75.75 0 0 1 0 1.5h-5a.75.75 0 0 1-.75-.75Zm2.75 2.25a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z"></path></svg></span><span class="prc-ActionList-ActionListSubContent-gKsFp" data-component="ActionList.Item--DividerContainer"><span id="_r_36_--label" class="prc-ActionList-ItemLabel-81ohH" data-component="ActionList.Item.Label">Sub-issues progress</span></span></a></li></ul></li></ul></nav></div><div class="prc-PageLayout-VerticalDivider-9QRmK prc-PageLayout-PaneVerticalDivider-le57g" data-component="PageLayout.VerticalDivider" data-variant-narrow="none" data-variant-regular="none" data-position="start" style="--spacing: var(--spacing-normal);"></div></div><main data-component="PageLayout.Content" class="prc-PageLayout-ContentWrapper-gR9eG Content__N1Ma51" data-is-hidden="false"><div class="prc-PageLayout-Content-xWL-A" data-width="large" style="--spacing: var(--spacing-none);"><div class="Box__RcSzit"><h2 class="Heading__r2D9Ds prc-Heading-Heading-MtWFE" data-component="Heading">Project settings</h2><div data-has-label="" class="FormControl__-_JbpM prc-FormControl-ControlVerticalLayout-8YotI" data-component="FormControl"><label for="settings-project-name" id="settings-project-name-label" class="prc-components-Label-2mrqP" data-component="FormControl.Label">Project name</label><div class="container__YpJHmd" style="width: 100%; max-width: 600px;"><span class="TextInput__SRMiPI TextInput-wrapper prc-components-TextInputWrapper-Hpdqi prc-components-TextInputBaseWrapper-wY-n0" data-no-trailing-action="true" data-component="TextInput" data-no-leading-visual="true" data-no-trailing-visual="true" aria-busy="false"><input aria-invalid="false" id="settings-project-name" data-component="input" class="prc-components-Input-IwWrt" type="text" value="@Atul766's    Client–Server Communication — Web Demo" fdprocessedid="qujndl"></span></div></div><div data-has-label="" class="FormControl__lY_mjd prc-FormControl-ControlVerticalLayout-8YotI" data-component="FormControl"><label for="_r_3j_" id="_r_3h_" class="prc-components-Label-2mrqP" data-component="FormControl.Label">Default repository</label><button data-component="Button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk" data-loading="false" data-size="medium" data-variant="default" aria-describedby="_r_3i_" aria-labelledby="_r_3h_ _r_3g_" id="_r_3g_" fdprocessedid="bitno" style="anchor-name: --anchored-overlay-anchor-_r_3n_;"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" focusable="false" aria-label="Public repository" class="octicon octicon-repo" role="img" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3">Atul766/client-server-communication</span><span data-component="trailingVisual" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></span></button><span class="prc-FormControl-Caption-GNJPU prc-Text-Text-9mHv3" data-component="FormControl.Caption" id="_r_3i_">By default, new issues created from this project are added to this repository.</span></div><div class="Box__j9hwJM"><div data-has-label="" class="prc-FormControl-ControlVerticalLayout-8YotI" data-component="FormControl"><label for="_r_3p_" id="_r_3p_-label" class="prc-components-Label-2mrqP" data-component="FormControl.Label">Short description</label><div class="container__YpJHmd" style="width: 100%; max-width: 600px;"><span class="prc-components-TextInputBaseWrapper-wY-n0" data-no-trailing-action="true" data-component="TextInput"><textarea data-component="Textarea" data-resize="both" aria-invalid="false" rows="7" cols="30" class="prc-Textarea-TextArea-snlco" placeholder="A short description about this project." maxlength="300" id="_r_3p_">A small project using Python. How to Client and Server create using the python </textarea></span></div></div></div><div><div class="Box_4__syXrHX"><div class="commentBoxContainer__ENsp3V"><fieldset aria-disabled="false" class="fieldSet__Iyv63E"><div class="hidden__EIV12Y"></div><legend class="InputLabel__32rNJS inputLabel__xF585x">README</legend><div class="container__l8D3Du"><span class="sr-only" id="_r_3v_" aria-live="polite">Markdown input:  edit mode selected.</span><markdown-toolbar for="_r_40_" role="toolbar" tabindex="0" style="display: none;"><md-header></md-header><md-bold></md-bold><md-italic></md-italic><md-quote></md-quote><md-code></md-code><md-link></md-link><md-unordered-list></md-unordered-list><md-ordered-list></md-ordered-list><md-task-list></md-task-list><md-mention></md-mention><md-ref></md-ref></markdown-toolbar><div style="display: contents;"><div class="writeWrapper__4K2MB1"><div class="header__3BFPRT"><div class="viewSwitchWrapper__lIhT06"><div class="viewSwitch__eVlS4z"><nav aria-label="View mode" class="tabNav__P8vAGk"><div role="tablist" aria-label="View mode" class="tabList__ud6oLF"><button type="button" role="tab" tabindex="0" aria-selected="true" class="tabNavLink__58OJcs active__1LHN62" data-telemetry-action="shared.markdown_editor.select_write_view" fdprocessedid="os9b43d">Write</button><button type="button" role="tab" tabindex="-1" aria-selected="false" class="tabNavLink__58OJcs" data-telemetry-action="shared.markdown_editor.select_preview_view">Preview</button></div></nav></div></div><div class="toolbar__GIIR8l"><div class="actionBar__cGVjVf prc-ActionBar-Nav-9spON" data-component="ActionBar" data-flush="false"><div role="toolbar" class="prc-ActionBar-List-9uz46" aria-label="Formatting tools" data-gap="none" data-size="medium" data-has-overflow="false"><div class="prc-ActionBar-OverflowContainer-AkYZs"><div class="prc-ActionBar-OverflowSpacer-tbHkV"></div><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_43_" tabindex="0" fdprocessedid="duxnbl"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-heading" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M3.75 2a.75.75 0 0 1 .75.75V7h7V2.75a.75.75 0 0 1 1.5 0v10.5a.75.75 0 0 1-1.5 0V8.5h-7v4.75a.75.75 0 0 1-1.5 0V2.75A.75.75 0 0 1 3.75 2Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_43_" popover="auto">Heading</span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_46_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-bold" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M4 2h4.5a3.501 3.501 0 0 1 2.852 5.53A3.499 3.499 0 0 1 9.5 14H4a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm1 7v3h4.5a1.5 1.5 0 0 0 0-3Zm3.5-2a1.5 1.5 0 0 0 0-3H5v3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_46_">Bold<span class="prc-src-InternalVisuallyHidden-2YaI6">(control b)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">b</span><span aria-hidden="true">B</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_49_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-italic" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M6 2.75A.75.75 0 0 1 6.75 2h6.5a.75.75 0 0 1 0 1.5h-2.505l-3.858 9H9.25a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.505l3.858-9H6.75A.75.75 0 0 1 6 2.75Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_49_">Italic<span class="prc-src-InternalVisuallyHidden-2YaI6">(control i)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">i</span><span aria-hidden="true">I</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4c_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-quote" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M1.75 2.5h10.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1 0-1.5Zm4 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5ZM2.5 7.75v6a.75.75 0 0 1-1.5 0v-6a.75.75 0 0 1 1.5 0Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4c_">Quote<span class="prc-src-InternalVisuallyHidden-2YaI6">(control shift right angle bracket)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">shift</span><span aria-hidden="true">⇧</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">right angle bracket</span><span aria-hidden="true">&gt;</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4f_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-code" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m11.28 3.22 4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L13.94 8l-3.72-3.72a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215Zm-6.56 0a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042L2.06 8l3.72 3.72a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L.47 8.53a.75.75 0 0 1 0-1.06Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4f_">Code<span class="prc-src-InternalVisuallyHidden-2YaI6">(control e)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">e</span><span aria-hidden="true">E</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4i_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-link" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4i_">Link<span class="prc-src-InternalVisuallyHidden-2YaI6">(control k)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">k</span><span aria-hidden="true">K</span></span></kbd></span></span><div class="prc-ActionBar-Group-peNCk" data-component="ActionBar.Group"><div data-component="ActionBar.VerticalDivider" aria-hidden="true" class="prc-ActionBar-Divider-6V8yH"></div><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4n_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-list-unordered" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M5.75 2.5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5ZM2 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm1-6a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM2 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4n_">Unordered list<span class="prc-src-InternalVisuallyHidden-2YaI6">(control 8)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">8</span><span aria-hidden="true">8</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4q_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-list-ordered" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M5 3.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h-8.5A.75.75 0 0 1 5 3.25Zm0 5a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h-8.5A.75.75 0 0 1 5 8.25Zm0 5a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1-.75-.75ZM.924 10.32a.5.5 0 0 1-.851-.525l.001-.001.001-.002.002-.004.007-.011c.097-.144.215-.273.348-.384.228-.19.588-.392 1.068-.392.468 0 .858.181 1.126.484.259.294.377.673.377 1.038 0 .987-.686 1.495-1.156 1.845l-.047.035c-.303.225-.522.4-.654.597h1.357a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5c0-1.005.692-1.52 1.167-1.875l.035-.025c.531-.396.8-.625.8-1.078a.57.57 0 0 0-.128-.376C1.806 10.068 1.695 10 1.5 10a.658.658 0 0 0-.429.163.835.835 0 0 0-.144.153ZM2.003 2.5V6h.503a.5.5 0 0 1 0 1H.5a.5.5 0 0 1 0-1h.503V3.308l-.28.14a.5.5 0 0 1-.446-.895l1.003-.5a.5.5 0 0 1 .723.447Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4q_">Numbered list<span class="prc-src-InternalVisuallyHidden-2YaI6">(control shift ampersand)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">shift</span><span aria-hidden="true">⇧</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">ampersand</span><span aria-hidden="true">&amp;</span></span></kbd></span></span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_4t_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-tasklist" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M2 2h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm4.655 8.595a.75.75 0 0 1 0 1.06L4.03 14.28a.75.75 0 0 1-1.06 0l-1.5-1.5a.749.749 0 0 1 .326-1.275.749.749 0 0 1 .734.215l.97.97 2.095-2.095a.75.75 0 0 1 1.06 0ZM9.75 2.5h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1 0-1.5Zm0 5h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1 0-1.5Zm0 5h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1 0-1.5Zm-7.25-9v3h3v-3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" popover="auto"><span id="_r_4t_">Task list<span class="prc-src-InternalVisuallyHidden-2YaI6">(control shift l)</span></span><span class="prc-TooltipV2-KeybindingHintContainer-Ymj-3 prc-TooltipV2-HasTextBefore-fdOXj" aria-hidden="true" data-component="Tooltip.KeybindingHintContainer"><kbd class="prc-KeybindingHint-KeybindingHint-qpYIs prc-Text-Text-9mHv3" data-component="KeybindingHint" data-testid="keybinding-hint"><span class="prc-components-Chord-DdhWN prc-components-ChordOnEmphasis-O-4BS prc-components-ChordSmall-c-P-x prc-Text-Text-9mHv3" data-component="Text" data-kbd-chord="true"> <span class="prc-src-InternalVisuallyHidden-2YaI6">control</span><span aria-hidden="true">⌃</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">shift</span><span aria-hidden="true">⇧</span> <span class="prc-src-InternalVisuallyHidden-2YaI6">l</span><span aria-hidden="true">L</span></span></kbd></span></span></div><div class="prc-ActionBar-Group-peNCk" data-component="ActionBar.Group"><div data-component="ActionBar.VerticalDivider" aria-hidden="true" class="prc-ActionBar-Divider-6V8yH"></div><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_52_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-mention" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 .5a7.499 7.499 0 0 1 7.499 7.462l.002.038v1.164a2.612 2.612 0 0 1-4.783 1.454A3.763 3.763 0 0 1 8 11.776 3.776 3.776 0 1 1 11.776 8v1.164a1.112 1.112 0 0 0 2.225 0L14 8a6 6 0 1 0-3.311 5.365.75.75 0 0 1 .673 1.341A7.5 7.5 0 1 1 8 .5Zm0 5.225a2.275 2.275 0 1 0 0 4.552 2.275 2.275 0 0 0 0-4.552Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_52_" popover="auto">Mention</span><button aria-disabled="false" data-component="IconButton" type="button" class="prc-Button-ButtonBase-9n-Xk iconButton__nmq5Kp prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_55_" tabindex="-1"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-cross-reference" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M2.75 3.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h4.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 13H9.06l-2.573 2.573A1.458 1.458 0 0 1 4 14.543V13H2.75A1.75 1.75 0 0 1 1 11.25v-7.5C1 2.784 1.784 2 2.75 2h5.5a.75.75 0 0 1 0 1.5ZM16 1.25v4.146a.25.25 0 0 1-.427.177L14.03 4.03l-3.75 3.75a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l3.75-3.75-1.543-1.543A.25.25 0 0 1 11.604 1h4.146a.25.25 0 0 1 .25.25Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_55_" popover="auto">Reference</span></div></div><button data-component="IconButton" type="button" data-more-button-inactive="true" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk prc-ActionBar-MoreButton-RHqpx prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_5a_" id="_r_57_" style="anchor-name: --anchored-overlay-anchor-_r_59_;"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-kebab-horizontal" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM1.5 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm13 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_5a_" popover="auto">More items</span></div></div><button data-component="IconButton" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" data-telemetry-action="shared.markdown_editor.open_saved_replies" class="prc-Button-ButtonBase-9n-Xk prc-Button-IconButton-fyge7" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="invisible" aria-labelledby="_r_5g_" id="_r_5e_" fdprocessedid="pneh1h" style="anchor-name: --anchored-overlay-anchor-_r_5f_;"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-reply" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M6.78 1.97a.75.75 0 0 1 0 1.06L3.81 6h6.44A4.75 4.75 0 0 1 15 10.75v2.5a.75.75 0 0 1-1.5 0v-2.5a3.25 3.25 0 0 0-3.25-3.25H3.81l2.97 2.97a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L1.47 7.28a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Z"></path></svg></button><span class="prc-TooltipV2-Tooltip-tLeuB" data-direction="s" data-component="Tooltip" aria-hidden="true" id="_r_5g_" popover="auto">Saved replies</span></div></div><div style="display: contents;"><div class="inputWrapper__Y2hEnV"><div class="container__YpJHmd" style="flex: 1 1 auto;"><span class="textArea__nu8suQ prc-components-TextInputBaseWrapper-wY-n0" data-no-trailing-action="true" data-component="TextInput"><textarea data-component="Textarea" data-resize="both" aria-required="false" aria-invalid="false" rows="5" cols="30" class="prc-Textarea-TextArea-snlco" id="_r_40_" placeholder="Let everyone know what this project is about, how to use it and link to important resources." aria-label="Markdown value" aria-describedby="_r_3v_" style="min-height: 5lh; max-height: 35lh; box-sizing: content-box; field-sizing: content; overflow-wrap: anywhere;"># Client–Server Communication—Web Demo
+
+A two-panel browser demo inspired by the supplied Python socket-programming files. The server and client panels appear side by side on one webpage and exchange messages through a Python WebSocket backend.
+
+## Features
+- Side-by-side server and client panels
+- Connect/disconnect each role independently
+- Send messages from client to server and replies from server to client
+- Connection status and timestamped message logs
+- Responsive layout for desktop and mobile
+
+## Requirements
+- Python 3.10+
+- FastAPI
+- Uvicorn
+
+## Run locally
+
+1. Extract the project ZIP and open a terminal in the project folder.
+2. (Recommended) Create and activate a virtual environment:
+
+   **Windows**
+   ```bash
+   py -m venv .venv
+   .venv\Scripts\activate
+   ```
+
+   **macOS / Linux**
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Start the app:
+
+   ```bash
+   python app.py
+   ```
+
+## Project structure
+
+```text
+client-server-web-demo/
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── static/
+│   └── index.html
+└── original_python/
+    ├── server.py
+    └── client.py
+```
+
+## How it works
+
+The supplied `server.py` and `client.py` use Python TCP sockets and terminal input/output. A browser cannot run those terminal scripts directly. This web version keeps the same client/server communication idea but uses WebSockets between the browser panels and a Python FastAPI application.
+
+The two panels are separate WebSocket connections to the Python backend. The backend forwards each message to the other role. This is a learning/demo implementation, not a production chat service; it supports one active connection per role.
+
+## Original terminal version
+
+The original scripts are preserved in `original_python/` for reference. They use the private LAN address `192.168.43.1` and port `8080`; change the IP to the server machine's reachable address before running them on a different network. Ensure the port is allowed by the firewall.
+
+
+
+3. 
+
+## Deployment note
+
+The app runs locally by default. To make it public, deploy the FastAPI app on a host that supports persistent WebSocket connections and configure its start command as `uvicorn app:app --host 0.0.0.0 --port $PORT` (or the host's required port variable).
+</textarea></span></div></div></div><div role="status"></div><div class="container__Sx9cv_"><div data-loading-wrapper="true"><button data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk button__EnzL0K" data-loading="false" data-size="small" data-variant="invisible" fdprocessedid="yl28s"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-paperclip" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M12.212 3.02a1.753 1.753 0 0 0-2.478.003l-5.83 5.83a3.007 3.007 0 0 0-.88 2.127c0 .795.315 1.551.88 2.116.567.567 1.333.89 2.126.89.79 0 1.548-.321 2.116-.89l5.48-5.48a.75.75 0 0 1 1.061 1.06l-5.48 5.48a4.492 4.492 0 0 1-3.177 1.33c-1.2 0-2.345-.487-3.187-1.33a4.483 4.483 0 0 1-1.32-3.177c0-1.195.475-2.341 1.32-3.186l5.83-5.83a3.25 3.25 0 0 1 5.553 2.297c0 .863-.343 1.691-.953 2.301L7.439 12.39c-.375.377-.884.59-1.416.593a1.998 1.998 0 0 1-1.412-.593 1.992 1.992 0 0 1 0-2.828l5.48-5.48a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-5.48 5.48a.492.492 0 0 0 0 .707.499.499 0 0 0 .352.154.51.51 0 0 0 .356-.154l5.833-5.827a1.755 1.755 0 0 0 0-2.481Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3">Paste, drop, or click to add files</span></span></button></div></div></div><div class="footer__9gRDKx" data-testid="markdown-editor-footer"><div class="childrenStyling__k3JZmY"></div></div></div></div></fieldset></div></div></div><div class="Box_1__UBooTp"><button data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk Button__s9-eBM" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="primary" fdprocessedid="eni1ww"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3">Save changes</span></span></button><div class="SavedState__kbMlMG prc-InlineMessage-InlineMessage-8xfK-" data-size="small" data-variant="success" data-component="InlineMessage"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-check-circle-fill prc-InlineMessage-InlineMessageIcon-rl8pZ" viewBox="0 0 12 12" width="12" height="12" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path></svg>Saved</div></div><h2 class="Heading__vFUDtP prc-Heading-Heading-MtWFE" data-component="Heading">More options</h2><div class="Box_2__xHMhZ6"><div class="ProjectSettingsCard__72pBux"><div class="ProjectSettingsCardHeader__uflKz0"><h3 class="cardTitle__WOv3IJ prc-Heading-Heading-MtWFE" data-component="Heading">Make a copy</h3><span class="cardDescription__pGpqYf">Make a copy of this project.</span></div><div class="ProjectSettingsCardBody__qEjeDF">
+<copy-project data-catalyst="">
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="https://github.com/users/Atul766/projects/beta/2/copy" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="WJhqGC7D7Dztrh6llKlcPbnYo8ItkPNyBpbHFjtD9lTi9yAE1uHt8n5f-8vQI-CgzNNIXexp9Lm_QIuFZecE6g" autocomplete="off">
+    
+<dialog-helper>
+  <dialog data-test-selector="project-copy-dialog" id="copy-project-dialog-2" aria-modal="true" aria-labelledby="copy-project-dialog-2-title" aria-describedby="copy-project-dialog-2-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium-portrait Overlay--motion-scaleFade overflow-visible Overlay--disableScroll">
+    <div data-view-component="true" class="Overlay-header">
+  <div class="Overlay-headerContentWrap">
+    <div class="Overlay-titleWrap">
+      <h1 class="Overlay-title " id="copy-project-dialog-2-title">
+        Make a copy
+      </h1>
+        
+    </div>
+    <div class="Overlay-actionWrap">
+      <button data-close-dialog-id="copy-project-dialog-2" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg></button>
+    </div>
+  </div>
+  
+</div>
+      
+      <div data-view-component="true" class="Overlay-body overflow-y-visible">
+        <p>
+          Make a copy of this project that can be used as a starting point for another project.
+        </p>
+
+        <ul class="list-style-none tmp-mb-3">
+          <li class="mb-1">
+            <svg aria-label="Green checkmark" role="img" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check color-fg-success">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+            Views, custom fields, insights, and workflows will be copied.
+          </li>
+          <li class="mb-1">
+            <svg aria-label="Dash" role="img" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-dash">
+    <path d="M2 7.75A.75.75 0 0 1 2.75 7h10a.75.75 0 0 1 0 1.5h-10A.75.75 0 0 1 2 7.75Z"></path>
+</svg>
+            Issues and pull requests will not be copied.
+          </li>
+          <li class="mb-1">
+            <label class="v-align-middle">
+              <input type="checkbox" class="v-align-middle" style="width: 16px;" name="memex_project_copy[include_draft_issues]">
+              <span class="v-align-middle">Draft issues will be copied if selected</span>
+            </label>
+          </li>
+        </ul>
+
+        <dl class="form-group mt-1">
+          <dt class="form-group-header">
+            <label for="project-owner" id="project-owner-label">Owner</label>
+          </dt>
+          <dd class="form-group-body">
+            <details class="js-owner-container position-relative details-reset details-overlay select-menu" data-target="copy-project.ownerPicker">
+              <summary class="btn select-menu-button with-gravatar" data-menu-button="" aria-describedby="project-owner-label" aria-haspopup="menu" role="button">
+                Select an owner
+              </summary>
+              <details-menu preload="" class="select-menu-modal position-absolute" style="z-index: 99;" src="/memexes/29409970/suggested_organizations" aria-labelledby="repository-owner-label" data-target="copy-project.ownerPickerMenu" role="menu">
+                <include-fragment data-target="copy-project.ownerPickerInclude" data-nonce="v2:8d6d881f-3d43-4a79-862e-d21bcd3bcc2c" data-view-component="true"><template shadowrootmode="open"><style>:host {display: block;}</style><slot></slot></template>
+  
+                  <span data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="32" height="32" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="tmp-my-3 mx-auto tmp-mx-auto d-block anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+
+  <div data-show-on-forbidden-error="" hidden="">
+    <div class="Box">
+  <div class="blankslate-container">
+    <div data-view-component="true" class="blankslate blankslate-spacious color-bg-default rounded-2">
+      
+
+      <h3 data-view-component="true" class="blankslate-heading">        Uh oh!
+</h3>
+      <p data-view-component="true" class="blankslate-description">        </p><p class="color-fg-muted my-2 mb-2 ws-normal">There was an error while loading. <a class="Link--inTextBlock" data-turbo="false" href="https://github.com/users/Atul766/projects/2/settings" aria-label="Please reload this page">Please reload this page</a>.</p>
+<p></p>
+
+</div>  </div>
+</div>  </div>
+</include-fragment>              </details-menu>
+            </details>
+          </dd>
+        </dl>
+        <div class="mb-1 mb-2">
+          <label class="d-block mb-1">New project name
+            <input class="width-full form-control" placeholder="Name" name="memex_project_copy[title]" value="[COPY] @Atul766's untitled project">
+          </label>
+        </div>
+</div>      <div data-view-component="true" class="Overlay-footer Overlay-footer--alignEnd Overlay-footer--divided">
+        <button data-close-dialog-id="copy-project-dialog-2" type="button" data-view-component="true" class="Button--secondary Button--medium Button d-inline-block">  <span class="Button-content">
+    <span class="Button-label">Cancel</span>
+  </span>
+</button>
+
+        <button data-target="copy-project.submitButton" data-disable-with="Creating project..." type="submit" data-view-component="true" class="Button--primary Button--medium Button d-inline-block" disabled="">  <span class="Button-content">
+    <span class="Button-label">Copy project</span>
+  </span>
+</button>
+
+</div>
+</dialog></dialog-helper>
+</form></copy-project>
+<button data-component="Button" type="button" aria-label="Make a copy" data-show-dialog-id="copy-project-dialog-2" data-telemetry-action="projects.settings.open_copy_dialog" class="prc-Button-ButtonBase-9n-Xk Button_1__TuRQsr" data-loading="false" data-size="medium" data-variant="default" id="settings-copy-project-dialog-2" fdprocessedid="mlrwd4"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-copy" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M0 6.75C0 5.784.784 5 1.75 5h1.5a.75.75 0 0 1 0 1.5h-1.5a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-1.5a.75.75 0 0 1 1.5 0v1.5A1.75 1.75 0 0 1 9.25 16h-7.5A1.75 1.75 0 0 1 0 14.25Z"></path><path d="M5 1.75C5 .784 5.784 0 6.75 0h7.5C15.216 0 16 .784 16 1.75v7.5A1.75 1.75 0 0 1 14.25 11h-7.5A1.75 1.75 0 0 1 5 9.25Zm1.75-.25a.25.25 0 0 0-.25.25v7.5c0 .138.112.25.25.25h7.5a.25.25 0 0 0 .25-.25v-7.5a.25.25 0 0 0-.25-.25Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3"><span>Make a copy</span></span></span></button></div></div></div><h3 class="Heading__vFUDtP prc-Heading-Heading-MtWFE" data-component="Heading">Danger zone</h3><div class="Box_5__o1I_Q6"><div class="Box_6__y0CYZs"><div class="ProjectSettingsCard__72pBux withDivider__rAoxDT"><div class="Box_1__R6c2lN"><h3 class="Heading_1__uzjMjk prc-Heading-Heading-MtWFE" data-component="Heading" id="visibilityHeading">Visibility</h3><span class="Text_4__B0Uz-u">This project is currently public.</span></div><div class="ProjectSettingsCardBody__qEjeDF"><div class="Box_7__MxGx6l"><div class="Box_8__w9VM1B"><div aria-live="polite"></div></div><button data-component="ActionMenu.Button" type="button" aria-haspopup="true" aria-expanded="false" tabindex="0" class="prc-Button-ButtonBase-9n-Xk ActionMenu_Button__-rw6L-" data-loading="false" data-size="medium" data-variant="default" aria-describedby="visibilityHeading" id="_r_5r_" fdprocessedid="s3b5x9" style="anchor-name: --anchored-overlay-anchor-_r_5t_;"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="leadingVisual" class="prc-Button-Visual-YNt2F prc-Button-LeadingVisual-UySKu prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-globe" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM5.78 8.75a9.64 9.64 0 0 0 1.363 4.177c.255.426.542.832.857 1.215.245-.296.551-.705.857-1.215A9.64 9.64 0 0 0 10.22 8.75Zm4.44-1.5a9.64 9.64 0 0 0-1.363-4.177c-.307-.51-.612-.919-.857-1.215a9.927 9.927 0 0 0-.857 1.215A9.64 9.64 0 0 0 5.78 7.25Zm-5.944 1.5H1.543a6.507 6.507 0 0 0 4.666 5.5c-.123-.181-.24-.365-.352-.552-.715-1.192-1.437-2.874-1.581-4.948Zm-2.733-1.5h2.733c.144-2.074.866-3.756 1.58-4.948.12-.197.237-.381.353-.552a6.507 6.507 0 0 0-4.666 5.5Zm10.181 1.5c-.144 2.074-.866 3.756-1.58 4.948-.12.197-.237.381-.353.552a6.507 6.507 0 0 0 4.666-5.5Zm2.733-1.5a6.507 6.507 0 0 0-4.666-5.5c.123.181.24.365.353.552.714 1.192 1.436 2.874 1.58 4.948Z"></path></svg></span><span data-component="text" class="prc-Button-Label-FWkx3">Public</span></span><span data-component="trailingAction" class="prc-Button-Visual-YNt2F prc-Button-VisualWrap-E4cnq"><svg data-component="Octicon" aria-hidden="true" focusable="false" class="octicon octicon-triangle-down" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" display="inline-block" overflow="visible" style="vertical-align: text-bottom;"><path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path></svg></span></button></div></div></div><div class="ProjectSettingsCard__72pBux withDivider__rAoxDT"><div class="ProjectSettingsCardHeader__uflKz0"><h3 class="cardTitle__WOv3IJ prc-Heading-Heading-MtWFE" data-component="Heading">Close project</h3><span class="cardDescription__pGpqYf">Closing a project will disable its workflows &amp; remove it from the list of open projects.</span></div><div class="ProjectSettingsCardBody__qEjeDF"><button data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="danger" fdprocessedid="um8dss"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3">Close this project</span></span></button></div></div><div class="ProjectSettingsCard__72pBux"><div class="ProjectSettingsCardHeader__uflKz0"><h3 class="cardTitle__WOv3IJ prc-Heading-Heading-MtWFE" data-component="Heading">Delete project</h3><span class="cardDescription__pGpqYf">Once you delete a project, there is no going back. Please be certain.</span></div><div class="ProjectSettingsCardBody__qEjeDF"><button data-component="Button" type="button" class="prc-Button-ButtonBase-9n-Xk" data-loading="false" data-no-visuals="true" data-size="medium" data-variant="danger" fdprocessedid="mmrk9j"><span data-component="buttonContent" data-align="center" class="prc-Button-ButtonContent-Iohp5"><span data-component="text" class="prc-Button-Label-FWkx3">Delete this project</span></span></button></div></div></div></div></div></div></main></div></div></div></div></div></projects-v2>
+
+    
+
+<div id="json-island-root" hidden="hidden">
+  <script type="application/json" id="memex-data">{"closedAt":null,"createdAt":"2026-12-17T10:47:02Z","description":"# Client–Server Communication—Web Demo\n\nA two-panel browser demo inspired by the supplied Python socket-programming files. The server and client panels appear side by side on one webpage and exchange messages through a Python WebSocket backend.\n\n## Features\n- Side-by-side server and client panels\n- Connect/disconnect each role independently\n- Send messages from client to server and replies from server to client\n- Connection status and timestamped message logs\n- Responsive layout for desktop and mobile\n\n## Requirements\n- Python 3.10+\n- FastAPI\n- Uvicorn\n\n## Run locally\n\n1. Extract the project ZIP and open a terminal in the project folder.\n2. (Recommended) Create and activate a virtual environment:\n\n   **Windows**\n   ```bash\n   py -m venv .venv\n   .venv\\Scripts\\activate\n   ```\n\n   **macOS / Linux**\n   ```bash\n   python3 -m venv .venv\n   source .venv/bin/activate\n   ```\n\n3. Install dependencies:\n\n   ```bash\n   pip install -r requirements.txt\n   ```\n\n4. Start the app:\n\n   ```bash\n   python app.py\n   ```\n\n## Project structure\n\n```text\nclient-server-web-demo/\n├── app.py\n├── requirements.txt\n├── README.md\n├── .gitignore\n├── static/\n│   └── index.html\n└── original_python/\n    ├── server.py\n    └── client.py\n```\n\n## How it works\n\nThe supplied `server.py` and `client.py` use Python TCP sockets and terminal input/output. A browser cannot run those terminal scripts directly. This web version keeps the same client/server communication idea but uses WebSockets between the browser panels and a Python FastAPI application.\n\nThe two panels are separate WebSocket connections to the Python backend. The backend forwards each message to the other role. This is a learning/demo implementation, not a production chat service; it supports one active connection per role.\n\n## Original terminal version\n\nThe original scripts are preserved in `original_python/` for reference. They use the private LAN address `192.168.43.1` and port `8080`; change the IP to the server machine's reachable address before running them on a different network. Ensure the port is allowed by the firewall.\n\n\n\n3. \n\n## Deployment note\n\nThe app runs locally by default. To make it public, deploy the FastAPI app on a host that supports persistent WebSocket connections and configure its start command as `uvicorn app:app --host 0.0.0.0 --port $PORT` (or the host's required port variable).\n","id":29409970,"number":2,"public":true,"shortDescription":"A small project using Python. How to Client and Server create using the python ","shortDescriptionHtml":"A small project using Python. How to Client and Server create using the python ","title":"@Atul766's untitled project","titleHtml":"@Atul766's untitled project","updatedAt":"2026-12-17T10:54:32Z","isTemplate":false,"templateId":null,"defaultIssueCreateRepository":{"id":1500524473,"isForked":false,"isPublic":true,"isArchived":false,"hasIssues":true,"name":"client-server-communication","owner":"Atul766","nameWithOwner":"Atul766/client-server-communication","url":"https://github.com/Atul766/client-server-communication","pushedAt":"2026-12-17T10:43:45Z"}}</script>
+  <script type="application/json" id="app-payload">{"current_user_settings":{"copilot_show_functionality":true}}</script>
+  <script type="application/json" id="logged-in-user">{"id":206176679,"global_relay_id":"U_kgDODEoBpw","login":"Atul766","name":"Atul766","avatarUrl":"https://avatars.githubusercontent.com/u/206176679?s=40\u0026v=4","paste_url_link_as_plain_text":false,"use_single_key_shortcut":true,"isSpammy":false}</script>
+    <script type="application/json" id="memex-paginated-items-data">{"nodes":[],"pageInfo":{"hasNextPage":false,"hasPreviousPage":false},"totalCount":{"value":0,"isApproximate":false}}</script>
+  <script type="application/json" id="memex-viewer-privileges">{"role":"admin","canChangeProjectVisibility":true,"canCopy":true,"canCopyAsTemplate":false}</script>
+  <script type="application/json" id="memex-columns-data">[{"dataType":"title","id":"Title","databaseId":461992781,"name":"Title","nameSlug":"title","position":1,"userDefined":false,"visible":true,"settings":null,"issueFieldId":null},{"dataType":"assignees","id":"Assignees","databaseId":461992782,"name":"Assignees","nameSlug":"assignees","position":2,"userDefined":false,"visible":true,"settings":null,"issueFieldId":null},{"dataType":"singleSelect","id":"Status","databaseId":461992783,"name":"Status","nameSlug":"status","position":3,"userDefined":false,"visible":true,"settings":{"options":[{"id":"f75ad846","name":"Todo","nameHtml":"Todo","color":"GREEN","description":"This item hasn't been started","descriptionHtml":"This item hasn't been started"},{"id":"47fc9ee4","name":"In Progress","nameHtml":"In Progress","color":"YELLOW","description":"This is actively being worked on","descriptionHtml":"This is actively being worked on"},{"id":"98236657","name":"Done","nameHtml":"Done","color":"PURPLE","description":"This has been completed","descriptionHtml":"This has been completed"}],"issueStatusSync":null,"issueStatusSyncDefault":false},"issueFieldId":null},{"dataType":"labels","id":"Labels","databaseId":461992784,"name":"Labels","nameSlug":"labels","position":4,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"linkedPullRequests","id":"Linked pull requests","databaseId":461992785,"name":"Linked pull requests","nameSlug":"linked-pull-requests","position":5,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"milestone","id":"Milestone","databaseId":461992786,"name":"Milestone","nameSlug":"milestone","position":6,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"repository","id":"Repository","databaseId":461992787,"name":"Repository","nameSlug":"repository","position":7,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"issueType","id":"Type","databaseId":461992788,"name":"Type","nameSlug":"type","position":8,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"reviewers","id":"Reviewers","databaseId":461992789,"name":"Reviewers","nameSlug":"reviewers","position":9,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"parentIssue","id":"Parent issue","databaseId":461992790,"name":"Parent issue","nameSlug":"parent-issue","position":10,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"subIssuesProgress","id":"Sub-issues progress","databaseId":461992791,"name":"Sub-issues progress","nameSlug":"sub-issues-progress","position":11,"userDefined":false,"visible":false,"settings":{"progressConfiguration":{"color":"GREEN","variant":"SEGMENTED","hideNumerals":false}},"issueFieldId":null},{"dataType":"created","id":"Created","databaseId":461992792,"name":"Created","nameSlug":"created","position":12,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"updated","id":"Updated","databaseId":461992793,"name":"Updated","nameSlug":"updated","position":13,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null},{"dataType":"closed","id":"Closed","databaseId":461992794,"name":"Closed","nameSlug":"closed","position":14,"userDefined":false,"visible":false,"settings":null,"issueFieldId":null}]</script>
+  <script type="application/json" id="memex-workflow-configurations-data">[{"triggerType":"item_added","defaultWorkflow":{"id":"item_added_set_field","name":"Item added to project","triggerType":"item_added","contentTypes":["Issue","PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"f75ad846"}}]},"enableable":true,"constraints":{"contentTypes":["Issue","PullRequest"]}},{"triggerType":"reopened","defaultWorkflow":{"id":"reopened_set_field","name":"Item reopened","triggerType":"reopened","contentTypes":["Issue","PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"47fc9ee4"}}]},"enableable":true,"constraints":{"contentTypes":["Issue","PullRequest"]}},{"triggerType":"closed","defaultWorkflow":{"id":"closed_set_field","name":"Item closed","triggerType":"closed","contentTypes":["Issue","PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}}]},"enableable":true,"constraints":{"contentTypes":["Issue","PullRequest"]}},{"triggerType":"review_changes_requested","defaultWorkflow":{"id":"review_changes_requested_set_field","name":"Code changes requested","triggerType":"review_changes_requested","contentTypes":["PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"47fc9ee4"}}]},"enableable":true,"constraints":{"contentTypes":["PullRequest"]}},{"triggerType":"review_approved","defaultWorkflow":{"id":"review_approved_set_field","name":"Code review approved","triggerType":"review_approved","contentTypes":["PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"47fc9ee4"}}]},"enableable":true,"constraints":{"contentTypes":["PullRequest"]}},{"triggerType":"merged","defaultWorkflow":{"id":"merged_set_field","name":"Pull request merged","triggerType":"merged","contentTypes":["PullRequest"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}}]},"enableable":true,"constraints":{"contentTypes":["PullRequest"]}},{"triggerType":"query_matched","defaultWorkflow":{"id":"query_matched_archive_project_item","name":"Auto-archive items","triggerType":"query_matched","contentTypes":["Issue"],"enabled":false,"actions":[{"actionType":"get_project_items","arguments":{"query":"is:closed updated:\u003c@today-2w"}},{"actionType":"archive_project_item","arguments":{}}]},"enableable":true,"constraints":{"contentTypes":["Issue","PullRequest"]}},{"triggerType":"query_matched","defaultWorkflow":{"id":"query_matched_add_project_item","name":"Auto-add to project","triggerType":"query_matched","contentTypes":["Issue","PullRequest"],"enabled":false,"actions":[{"actionType":"get_items","arguments":{"query":"is:issue,pr is:open label:bug","repositoryId":null}},{"actionType":"add_project_item","arguments":{"repositoryId":null}}]},"enableable":true,"constraints":{"contentTypes":["Issue","PullRequest"]}},{"triggerType":"project_item_column_update","defaultWorkflow":{"id":"project_item_column_update_close_item","name":"Auto-close issue","triggerType":"project_item_column_update","contentTypes":["Issue"],"enabled":false,"actions":[{"actionType":"get_project_items","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}},{"actionType":"close_item","arguments":{}}]},"enableable":true,"constraints":{"contentTypes":["Issue"]}},{"triggerType":"sub_issues","defaultWorkflow":{"id":"sub_issues_add_project_item","name":"Auto-add sub-issues to project","triggerType":"sub_issues","contentTypes":["Issue"],"enabled":false,"actions":[{"actionType":"get_sub_issues","arguments":{}},{"actionType":"add_project_item","arguments":{"subIssue":true}}]},"enableable":true,"constraints":{"contentTypes":["Issue"]}},{"triggerType":"pr_connected","defaultWorkflow":{"id":"pr_connected_set_field","name":"Pull request linked to issue","triggerType":"pr_connected","contentTypes":["Issue"],"enabled":false,"actions":[{"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"47fc9ee4"}}]},"enableable":true,"constraints":{"contentTypes":["Issue"]}}]</script>
+  <script type="application/json" id="memex-workflows-data">[{"id":139490557,"name":"Item closed","number":1,"triggerType":"closed","contentTypes":["Issue","PullRequest"],"enabled":true,"actions":[{"id":185716744,"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}}]},{"id":139490558,"name":"Pull request merged","number":2,"triggerType":"merged","contentTypes":["PullRequest"],"enabled":true,"actions":[{"id":185716745,"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}}]},{"id":139490559,"name":"Auto-close issue","number":3,"triggerType":"project_item_column_update","contentTypes":["Issue"],"enabled":true,"actions":[{"id":185716746,"actionType":"get_project_items","arguments":{"fieldId":461992783,"fieldOptionId":"98236657"}},{"id":185716747,"actionType":"close_item","arguments":{}}]},{"id":139490560,"name":"Auto-add sub-issues to project","number":4,"triggerType":"sub_issues","contentTypes":["Issue"],"enabled":true,"actions":[{"id":185716748,"actionType":"get_sub_issues","arguments":{}},{"id":185716749,"actionType":"add_project_item","arguments":{"subIssue":true}}]},{"id":139490561,"name":"Pull request linked to issue","number":5,"triggerType":"pr_connected","contentTypes":["Issue"],"enabled":true,"actions":[{"id":185716750,"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"47fc9ee4"}}]},{"id":139490562,"name":"Item added to project","number":6,"triggerType":"item_added","contentTypes":["Issue","PullRequest"],"enabled":true,"actions":[{"id":185716751,"actionType":"set_field","arguments":{"fieldId":461992783,"fieldOptionId":"f75ad846"}}]}]</script>
+  <script type="application/json" id="memex-charts-data">[]</script>
+  <script type="application/json" id="memex-refresh-api-data">{"url":"/users/Atul766/projects/beta/2/refresh"}</script>
+  <script type="application/json" id="memex-update-api-data">{"url":"/users/Atul766/projects/beta/2"}</script>
+  <script type="application/json" id="memex-delete-api-data">{"url":"/users/Atul766/projects/beta/2"}</script>
+  <script type="application/json" id="memex-collaborators-api-data">{"url":"/memexes/29409970/settings/collaborators"}</script>
+  <script type="application/json" id="memex-add-collaborators-api-data">{"url":"/memexes/29409970/settings/collaborators"}</script>
+  <script type="application/json" id="memex-remove-collaborators-api-data">{"url":"/memexes/29409970/settings/collaborators"}</script>
+  
+  
+  <script type="application/json" id="memex-suggested-collaborators-api-data">{"url":"/memexes/29409970/settings/collaborators/suggestions"}</script>
+  <script type="application/json" id="memex-suggested-issue-fields-api-data">{"url":"/memexes/29409970/suggested_issue_fields"}</script>
+  <script type="application/json" id="memex-item-create-api-data">{"url":"/memexes/29409970/items"}</script>
+  <script type="application/json" id="memex-item-create-bulk-api-data">{"url":"/memexes/29409970/items/bulk"}</script>
+  <script type="application/json" id="memex-item-create-repository-bulk-api-data">{"url":"/memexes/29409970/items/repository_bulk"}</script>
+  <script type="application/json" id="memex-item-update-bulk-api-data">{"url":"/memexes/29409970/items/bulk"}</script>
+  <script type="application/json" id="memex-item-get-api-data">{"url":"/memexes/29409970/items"}</script>
+  <script type="application/json" id="memex-item-update-api-data">{"url":"/memexes/29409970/items"}</script>
+  <script type="application/json" id="memex-item-delete-api-data">{"url":"/memexes/29409970/items"}</script>
+  <script type="application/json" id="memex-item-convert-issue-api-data">{"url":"/memexes/29409970/items/convert"}</script>
+  <script type="application/json" id="memex-item-archive-api-data">{"url":"/memexes/29409970/items/archive"}</script>
+  <script type="application/json" id="memex-item-unarchive-api-data">{"url":"/memexes/29409970/items/unarchive"}</script>
+  <script type="application/json" id="memex-paginated-items-get-api-data">{"url":"/memexes/29409970/paginated_items"}</script>
+  <script type="application/json" id="memex-item-suggested-assignees-api-data">{"url":"/memexes/29409970/items/suggestions/assignees"}</script>
+  <script type="application/json" id="memex-item-suggested-labels-api-data">{"url":"/memexes/29409970/items/suggestions/labels"}</script>
+  <script type="application/json" id="memex-item-suggested-milestones-api-data">{"url":"/memexes/29409970/items/suggestions/milestones"}</script>
+  <script type="application/json" id="memex-item-suggested-issue-types-api-data">{"url":"/memexes/29409970/items/suggestions/issue_types"}</script>
+  <script type="application/json" id="memex-preview-markdown-api-data">{"url":"/preview"}</script>
+  <script type="application/json" id="memex-get-sidepanel-item-api-data">{"url":"/memexes/29409970/side_panel_item"}</script>
+  <script type="application/json" id="memex-comment-on-sidepanel-item-api-data">{"url":"/memexes/29409970/side_panel_item/comment"}</script>
+  <script type="application/json" id="memex-update-sidepanel-item-state-api-data">{"url":"/memexes/29409970/side_panel_item/update_state"}</script>
+  <script type="application/json" id="memex-update-sidepanel-item-api-data">{"url":"/memexes/29409970/side_panel_item/update"}</script>
+  <script type="application/json" id="memex-edit-sidepanel-comment-api-data">{"url":"/memexes/29409970/side_panel_item/comment"}</script>
+  <script type="application/json" id="memex-update-sidepanel-item-reaction-api-data">{"url":"/memexes/29409970/side_panel_item/update_reaction"}</script>
+  <script type="application/json" id="memex-sidepanel-item-suggestions-api-data">{"url":"/memexes/29409970/side_panel_item/suggestions"}</script>
+  <script type="application/json" id="memex-column-create-api-data">{"url":"/memexes/29409970/columns"}</script>
+  <script type="application/json" id="memex-import-issue-fields-api-data">{"url":"/memexes/29409970/columns/issue-fields/import"}</script>
+  <script type="application/json" id="memex-column-update-api-data">{"url":"/memexes/29409970/columns"}</script>
+  <script type="application/json" id="memex-column-delete-api-data">{"url":"/memexes/29409970/columns"}</script>
+  <script type="application/json" id="memex-column-option-create-api-data">{"url":"/memexes/29409970/column_options"}</script>
+  <script type="application/json" id="memex-column-option-update-api-data">{"url":"/memexes/29409970/column_options"}</script>
+  <script type="application/json" id="memex-column-option-delete-api-data">{"url":"/memexes/29409970/column_options"}</script>
+  <script type="application/json" id="memex-workflow-create-api-data">{"url":"/memexes/29409970/workflows"}</script>
+  <script type="application/json" id="memex-workflow-update-api-data">{"url":"/memexes/29409970/workflows"}</script>
+  <script type="application/json" id="memex-workflow-delete-api-data">{"url":"/memexes/29409970/workflows"}</script>
+  <script type="application/json" id="memex-autopilot-configurations-api-data">{"url":"/memexes/29409970/auto_assign_agent_configurations"}</script>
+  <script type="application/json" id="memex-autopilot-configuration-create-api-data">{"url":"/memexes/29409970/auto_assign_agent_configurations"}</script>
+  <script type="application/json" id="memex-autopilot-configuration-update-api-data">{"url":"/memexes/29409970/auto_assign_agent_configurations"}</script>
+  <script type="application/json" id="memex-autopilot-configuration-destroy-api-data">{"url":"/memexes/29409970/auto_assign_agent_configurations"}</script>
+  <script type="application/json" id="memex-enabled-features">["memex_historical_charts_on_assignees_milestones","memex_roadmap_focusable_marker_nubs","memex_small_viewport_a11y","memex_touch_to_drag","memex_issue_field_sidebar_badge","memex_milestone_caching","memex_label_suggestions","memex_move_far_column_actions","issue_status_project_sync_opt_out","memex_automation_enabled"]</script>
+  <script type="application/json" id="memex-feedback">{"url":"https://github.com/github-community/community/discussions/categories/issues","issue_viewer_url":"https://github.com/orgs/community/discussions/62400","pwl_beta_url":"https://github.com/orgs/community/discussions/152407"}</script>
+  
+  <script type="application/json" id="memex-user-notices">["project_issue_fields_onboarding"]</script>
+  <script type="application/json" id="search-repositories-api-data">{"url":"/users/Atul766/projects/beta/search/repositories"}</script>
+  <script type="application/json" id="search-issues-and-pulls-api-data">{"url":"/users/Atul766/projects/beta/search/issues_and_pulls"}</script>
+  <script type="application/json" id="count-issues-and-pulls-api-data">{"url":"/users/Atul766/projects/beta/count/issues_and_pulls"}</script>
+  <script type="application/json" id="suggested-repositories-api-data">{"url":"/users/Atul766/projects/beta/suggestions/repositories"}</script>
+  <script type="application/json" id="reserved-column-names">["Assignees","Reviewers","Labels","Linked issues","Linked pull requests","Milestone","Repository","Title","Tracks","Tracked by","Status","Parent issue","Sub-issues progress","Created","Updated","Closed","Repo","Assignee","Reviewer","Label","Linked Issue","Linked Pull Request","Linked pull request","Linked pull requests","Tracked By","is","no","author","created","updated","closed","Type","Relates to","Relates-to"]</script>
+  <script type="application/json" id="stats-post-api-data">{"url":"/users/Atul766/projects/beta/2/_stats"}</script>
+  <script type="application/json" id="theme-preferences">{"mode":"auto","light":"light","dark":"dark","markdown_fixed_width_font":false,"preferred_emoji_skin_tone":0}</script>
+  <script type="application/json" id="media-urls">{"projectTemplateDialog":{"boardLight":"https://github.githubassets.com/assets/memex-templates-board-light-35edd873a1aa.png","boardDark":"https://github.githubassets.com/assets/memex-templates-board-dark-f9c337c7b2d8.png","tableLight":"https://github.githubassets.com/assets/memex-templates-table-light-7e106c77d652.png","tableDark":"https://github.githubassets.com/assets/memex-templates-table-dark-f087c368937a.png","roadmapLight":"https://github.githubassets.com/assets/memex-templates-roadmap-light-96bb3ac10969.png","roadmapDark":"https://github.githubassets.com/assets/memex-templates-roadmap-dark-2f56a6344da0.png","featureLight":"https://github.githubassets.com/images/modules/memexes/memex-templates-feature-light.png","featureDark":"https://github.githubassets.com/images/modules/memexes/memex-templates-feature-dark.png","backlogLight":"https://github.githubassets.com/images/modules/memexes/memex-templates-team-backlog-light.png","backlogDark":"https://github.githubassets.com/images/modules/memexes/memex-templates-team-backlog-dark.png"},"insightsChartLimitDialog":{"bannerLight":"https://github.githubassets.com/assets/insights-chart-limit-dialog-banner-light-719b29731670.png","bannerDark":"https://github.githubassets.com/assets/insights-chart-limit-dialog-banner-dark-eb05215f6091.png"},"issueTypes":{"popoverLight":"https://github.githubassets.com/assets/memex-issue-types-popover-light-3766f7e87102.png","popoverDark":"https://github.githubassets.com/assets/memex-issue-types-popover-dark-9efcdeec9928.png","demoDark":"https://github.githubassets.com/assets/memex-issue-types-demo-6fc3e7abcd7d.mp4","demoLight":"https://github.githubassets.com/assets/memex-issue-types-demo-6fc3e7abcd7d.mp4","announcementDark":"https://github.githubassets.com/assets/memex-issue-types-announcement-dark-6921e8adffb5.png","announcementLight":"https://github.githubassets.com/assets/memex-issue-types-announcement-light-3d3f219e9dd6.png"}}</script>
+    <script type="application/json" id="memex-creator">{"id":206176679,"login":"Atul766","name":"Atul766","avatarUrl":"https://avatars.githubusercontent.com/u/206176679?s=40\u0026v=4"}</script>
+  <script type="application/json" id="memex-owner">{"id":206176679,"login":"Atul766","name":"Atul766","avatarUrl":"https://avatars.githubusercontent.com/u/206176679?s=40\u0026v=4","type":"user","isEnterpriseManaged":false,"userNameDisplayConfiguration":"handle"}</script>
+  <script type="application/json" id="memex-alive">{"presenceChannel":null,"messageChannel":"eyJjIjoibWVtZXg6Mjk0MDk5NzAiLCJ0IjoxNzk3NTA0OTcxfQ==--2c1ed84e3e9177555a41a03ad81cc0704ed860319af017cbd96d3b7ec6024497"}</script>
+  <script type="application/json" id="memex-refresh-events">["github.memex.v1.MemexProjectColumnCreate","github.memex.v1.MemexProjectColumnUpdate","github.memex.v1.MemexProjectColumnDestroy","github.memex.v0.MemexProjectEvent","github.memex.v0.MemexProjectViewCreate","github.memex.v0.MemexProjectViewUpdate","github.memex.v0.MemexProjectViewDestroy","github.v1.IssueFieldOptionCreate","github.v1.IssueFieldOptionUpdate","github.v1.IssueFieldOptionDestroy"]</script>
+  <script type="application/json" id="memex-limits">{"projectItemLimit":50000,"singleSelectColumnOptionsLimit":100,"singleSelectDescriptionMaxLength":450,"autoAddCreationLimit":1,"viewsLimit":50}</script>
+  <script type="application/json" id="memex-relay-ids">{"memexProject":"PVT_kwHODEoBp84BwMKy"}</script>
+
+  <script type="application/json" id="memex-chart-create-api-data">{"url":"/memexes/29409970/charts"}</script>
+  <script type="application/json" id="memex-chart-show-api-data">{"url":"/memexes/29409970/charts/query"}</script>
+  <script type="application/json" id="memex-chart-update-api-data">{"url":"/memexes/29409970/charts"}</script>
+  <script type="application/json" id="memex-chart-delete-api-data">{"url":"/memexes/29409970/charts"}</script>
+  
+  <script type="application/json" id="memex-tracked-by-api-data">{"url":"/memexes/29409970/items/parent"}</script>
+  <script type="application/json" id="memex-items-sub-issues-api-data">{"url":"/memexes/29409970/items/sub_issues"}</script>
+  <script type="application/json" id="memex-reindex-items-api-data">{"url":"/memexes/29409970/items/reindex"}</script>
+
+  <script type="application/json" id="memex-statuses-api-data">{"url":"/memexes/29409970/statuses"}</script>
+  <script type="application/json" id="memex-status-create-api-data">{"url":"/memexes/29409970/statuses"}</script>
+  <script type="application/json" id="memex-status-destroy-api-data">{"url":"/memexes/29409970/statuses","method":"delete"}</script>
+  <script type="application/json" id="memex-status-update-api-data">{"url":"/memexes/29409970/statuses"}</script>
+
+  <script type="application/json" id="memex-filter-suggestions-api-data">{"url":"/users/Atul766/projects/beta/2/filter_suggestions"}</script>
+
+  <script type="application/json" id="memex-notification-subscription-create-api-data">{"url":"/memexes/29409970/notifications/subscribe"}</script>
+  <script type="application/json" id="memex-notification-subscription-destroy-api-data">{"url":"/memexes/29409970/notifications/unsubscribe"}</script>
+
+  
+
+  <script type="application/json" id="memex-dismiss-notice-api-data">{"url":"/users/Atul766/projects/beta/2/dismiss_notice"}</script>
+
+  <script type="application/json" id="memex-views">[{"id":54711326,"number":1,"name":"View 1","groupBy":[],"sortBy":[],"visibleFields":[461992781,461992782,461992783,461992785,461992791],"filter":null,"layout":"table_layout","priority":9223372036854775907,"createdAt":"2026-12-17T10:47:02Z","updatedAt":"2026-12-17T10:47:02Z","verticalGroupBy":[],"aggregationSettings":{"hideItemsCount":false,"sum":[]},"layoutSettings":{"table":{"hierarchy":{"enabled":true},"agentAssignment":{"visible":true}}},"sliceBy":{}}]</script>
+
+  <script type="application/json" id="memex-view-create-api-data">{"url":"/memexes/29409970/views"}</script>
+  <script type="application/json" id="memex-view-update-api-data">{"url":"/memexes/29409970/views"}</script>
+  <script type="application/json" id="memex-view-delete-api-data">{"url":"/memexes/29409970/views"}</script>
+
+
+    <script type="application/json" id="memex-system-templates">[{"id":"team_planning","title":"Team planning","shortDescription":"Manage your team's work items, plan upcoming cycles, and understand team capacity","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-team-planning-updated-light-139928372e7f.png","dark":"https://github.githubassets.com/assets/memex-templates-team-planning-updated-dark-9a73b28b67eb.png"}},{"id":"kanban","title":"Kanban","shortDescription":"Visualize the status of your project and limit work in progress","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-kanban-light-511062823828.png","dark":"https://github.githubassets.com/assets/memex-templates-kanban-dark-9689cba20999.png"}},{"id":"feature_release","title":"Feature release","shortDescription":"Manage your team's prioritized work items when planning for a feature release 🚀","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-feature-release-light-8e16034b15fa.png","dark":"https://github.githubassets.com/assets/memex-templates-feature-release-dark-68b9b1087c30.png"}},{"id":"bug_tracker","title":"Bug tracker","shortDescription":"Track and triage your bugs 🐛","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-bug-tracker-light-d5b505cf1ed7.png","dark":"https://github.githubassets.com/assets/memex-templates-bug-tracker-dark-8a73034548e7.png"}},{"id":"iterative_development","title":"Iterative development","shortDescription":"Plan your current and upcoming iterations as you work through your prioritized backlog of items","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-iterative-development-light-c4982697dc9f.png","dark":"https://github.githubassets.com/assets/memex-templates-iterative-development-dark-c83add2b3d99.png"}},{"id":"product_launch","title":"Product launch","shortDescription":"Manage work items across teams and functions when planning for a product launch 🚀","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-product-launch-light-377265f45815.png","dark":"https://github.githubassets.com/assets/memex-templates-product-launch-dark-45f6320e13ea.png"}},{"id":"roadmap_template","title":"Roadmap","shortDescription":"Manage your team's long term plans as you plan out your roadmap","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-roadmap-template-light-608f38b655d8.png","dark":"https://github.githubassets.com/assets/memex-templates-roadmap-template-dark-2c97f4c7dd56.png"}},{"id":"team_retrospective","title":"Team retrospective","shortDescription":"Reflect as a team what went well, what can be improved next time, and action items","imageUrl":{"light":"https://github.githubassets.com/assets/memex-templates-team-retrospective-light-b260db5b00af.png","dark":"https://github.githubassets.com/assets/memex-templates-team-retrospective-dark-4fec8a7270ed.png"}}]</script>
+
+  
+  
+
+
+  <script type="application/json" id="github-runtime">"dotcom"</script>
+  <script type="application/json" id="github-version-number">"unknown"</script>
+  
+  <script type="application/json" id="github-billing-enabled">true</script>
+
+  <script type="application/json" id="copy-memex-project-partial-data">{"url":"/memexes/29409970/copy_project_partial"}</script>
+
+  <script type="application/json" id="memex-post-feedback-api-data">{"url":"/users/Atul766/projects/beta/2/feedback"}</script>
+</div>
+  <div id="portal-root"></div></div>
+
+  </div>
+
+  
+    <ghcc-consent id="ghcc" class="position-fixed bottom-0 left-0" style="z-index: 999999" data-locale="en" data-initial-cookie-consent-allowed="" data-cookie-consent-required="false" data-catalyst=""></ghcc-consent>
+
+
+
+
+  <div id="ajax-error-message" class="ajax-error-message flash flash-error" hidden="">
+    <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-alert">
+    <path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path>
+</svg>
+    <button type="button" class="flash-close js-ajax-error-dismiss" aria-label="Dismiss error">
+      <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg>
+    </button>
+    You can’t perform that action at this time.
+  </div>
+
+    <template id="site-details-dialog"></template>
+
+    <div class="Popover js-hovercard-content position-absolute" style="display: none; outline: none;">
+  <div class="Popover-message Popover-message--bottom-left Popover-message--large Box color-shadow-large" style="width:360px;"></div>
+</div>
+
+    <template id="snippet-clipboard-copy-button"></template>
+<template id="snippet-clipboard-copy-button-unpositioned"></template>
+
+
+    <style>
+      .user-mention[href$="/Atul766"] {
+        color: var(--color-user-mention-fg);
+        background-color: var(--bgColor-attention-muted, var(--color-attention-subtle));
+        border-radius: 2px;
+        margin-left: -2px;
+        margin-right: -2px;
+      }
+      .user-mention[href$="/Atul766"]:before,
+      .user-mention[href$="/Atul766"]:after {
+        content: '';
+        display: inline-block;
+        width: 2px;
+      }
+    </style>
+
+
+    </div>
+    <div id="js-global-screen-reader-notice" class="sr-only mt-n1" aria-live="polite" aria-atomic="true"></div>
+    <div id="js-global-screen-reader-notice-assertive" class="sr-only mt-n1" aria-live="assertive" aria-atomic="true"></div>
+  
+
+
+<span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
